@@ -20,6 +20,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 | 2026-12-11 | 只收 4 條真信號 · 其餘當噪音 | signal-20261211/ | 3349 | 42767bf2d3400ecd8526ca800a5a5ed16633c2bc8174a32f1decec53e53bea4bc3daab156e64bb2aa0d63a2b26d3e1291c10c69a8aff90aa52ca65aa0a6a274e |
 | 2026-12-11 | 廣東入境旅遊 2025 · 實值鏈式 | guangdong-inbound-2025/ | 6031 | 4f68c5629796de97e8707497621c7defd2f061d2bf5c380666606802b0a8607f2cf4bd59e5e23c6a4509fb35c6c393fc669de638da51b4ba3a04a59f7ece99c9 |
 | 2026-12-11 | 黃金「無法被黑」 · 實值鏈式 | gold-cyber-2026/ | 6517 | eb47dd4da05e16d182945aeb6b4a18dbbb3b9146dff08bb4a23f49545997e5e7a2f7d7956349f09e38c89bcfde791f9d68c06aeb00180549396d4373fea40e7b |
+| 2026-12-11 | 中央經濟工作會議 · 實值鏈式 | cewc-20261211/ | 6709 | 5fe974e9293073f7d833749efbd578b7107fe8c1543b2d4a80cc70931970b1d893aafae7723ebb7e74ac9ba0de2fd70ee692be03a7714e2bdff2b372707c4654 |
 
 ## 廣東入境旅遊 2025 · 補充
 
@@ -73,12 +74,32 @@ Release：`v2026-12-11-gold-cyber-6517`
 
 一句話：這篇文章用一條自己否定的規則，算出一個 18%，再用「無法被黑」把金屬和帳本混為一談。
 
+## 中央經濟工作會議 · 補充
+
+資料夾：`cewc-20261211/`
+
+載荷：`cewc-20261211.txt`（UTF-8 無 BOM，LF）
+載荷字節數：6709（僅段 0-6，不含鏈表，不含切點行）
+
+載荷雙哈希 SHA-512x2：
+8c8d7743d53e1f6bee3e183a3bb3f54ef34a791bc5046e665ccf2d0dce177a30e61214a61758c8792262f8a6d624576132bb3cc89e14bebb4e1a723421c19dc1
+
+Merkle 根：
+845115873f1f69f046d988f9b2e2be44f7865c79e63b5285aac3bb7044bcb572ad5afed4157bafcb733ceb6437645368dec2065206da5d05b9449c100a9e282a
+
+終鏈：
+5fe974e9293073f7d833749efbd578b7107fe8c1543b2d4a80cc70931970b1d893aafae7723ebb7e74ac9ba0de2fd70ee692be03a7714e2bdff2b372707c4654
+
+簽名對象 SHA-512：
+ce20bb18fed3f563c5ec0e3b5b14d3bf24076f8a62574613e5ba6662790295ad763cb92b18e59b2c42afcf84ae3101e24134321523c2d7667015e98d87c703af
+
+README SHA-512：
+decc8601d55b423db467d7c423e6f28008bd04793f36dff6e77b74ec46f3cd64d6f5410b9871bd054dd42770bd6db13141a42c9e93995deaa6a2ef31755348a0
+
+Release：`v2026-12-11-cewc-6709`
+
+一句話：先付來源代價，再談異動價值。
+
 ## 規則
 
-- 7 段，段 0 命題+口徑，段 1-[N]，段 5 結論，段 6 規則，驗鏈在鏈外
-- 域標籤：[DOMAIN]-SEGn，載荷域標籤：[DOMAIN]-FILE
-- 雙哈希：SHA-512(SHA-512(域標籤+段全文))
-- 鏈：第一鏈 = 段 0 雙哈希，後續鏈 = SHA-512(前鏈 + 本段雙哈希)
-- Merkle 填充：七葉補一葉，補葉 = SHA-512(0x00 + 索引 6 之葉)，不複製末葉
-- 雙簽：ML-DSA-65 + SLH-DSA-128s，簽名對象 = 載荷雙哈希 + Merkle 根 + 終鏈，三者串接後 SHA-512 再簽
-- 時間錨：可信時間戳、兩套公鑰、簽署者身分，四項待填
+- 7 段，段 0 命題
