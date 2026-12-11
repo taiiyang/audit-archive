@@ -7,8 +7,8 @@
 
 ## 文件
 
-- `TTFOR-20261212-collection-01.txt`：母本，TXT 為驗鏈母本
-- `TTFOR-20261212-collection-01.pdf`：呈現層，不參與鏈計算，PDF 與 TXT 不一致時，以 TXT 為準
+- [TTFOR-20261212-collection-01.txt](./TTFOR-20261212-collection-01.txt)，母本，TXT 為驗鏈母本
+- [TTFOR-20261212-collection-01.pdf](./TTFOR-20261212-collection-01.pdf)，呈現層，不參與鏈計算，PDF 與 TXT 不一致時，以 TXT 為準
 
 ## 來源
 
