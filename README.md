@@ -1,5 +1,7 @@
 # 審計存證 · audit-archive
 
+> 完整終鏈與時間戳見 Releases：https://github.com/taiiyang/audit-archive/releases
+
 自證一致級（待簽），簽名未落地前，不稱不可偽造級。
 
 TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不一致時，以 TXT 為準。
