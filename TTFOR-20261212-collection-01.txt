@@ -1,0 +1,87 @@
+# TTFOR · 三五一室 · 丙午冬月初四 · 實值 · 廣州海珠
+
+包：TTFOR-20261212-collection-01/
+建包：丙午年冬月初四，2026-12-12，廣州海珠
+口徑：北京時間；F0 只寫可核事實，F1 只寫一層變化
+母本：TXT 為驗鏈母本
+狀態：已定稿，待篩
+篩選日：2026-12-14，明日的明日再篩
+用途：冬月初五合集備選，文件 1
+來源：Reuters，2026-12-11，Anthropic CEO Amodei says tech leaders misunderstand AI risks
+連結：https://www.reuters.com/legal/legalindustry/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-2026-12-11/
+譯文口徑：英文引文均為本包譯，非中央譯文。若中央譯文發布，以中央譯文為準，替換本包譯，不動 F0 事實。
+
+---段 0 · F0 · 可核事實---
+
+1. 2026-12-10，Anthropic 上調災難風險評估。
+2. 上調項：用 AI 訓練下一代 AI 的災難風險，2026-08 為 low，本包譯：低，2026-12-10 為 uncertain，本包譯：不確定。
+3. 未上調項：AI 違背人類意圖造成災難傷害，自 2026-08 以來上升，仍為 low，本包譯：低。
+4. Anthropic 承認：錯位風險評估部分依賴主觀判斷。
+5. 加密禁令：2026-12-08 週二，禁止客戶用其模型開發針對現有與未來加密系統的破解技術。
+6. 訓練推遲：上個月稱，下一代先進模型初始訓練推遲至 1 月，以加強安全措施。
+7. 60 Minutes：主持人追問是否包括 Zuckerberg 與 Huang，Amodei 回 People like that。本包譯：像他們那樣的人。
+8. 原話，本包譯：我認為他們不理解這些系統的本質，不存在某一個特定的缺陷。問題在於，這是一種更複雜、更不可預測的技術。
+   原文：I don't think they understand the nature of these systems, that there's no one specific bug. The issue is that this is a more complex and unpredictable technology.
+9. 原話，本包譯：這些人有著一種深切關注安全、把事情做對的 ethos。我們需要在人工智能世界裡培養這種 ethos。
+   原文：These people have an ethos of deep concern about safety and about doing things the right way. And we need to develop that ethos in the world of AI.
+10. Nvidia 與 Meta 未即時回應 Reuters 置評請求。本包譯：未即時回應。
+11. Trump 一句 a little too super，本包譯：有點太超了。Reuters 只寫 Amodei 提及，未寫完整上下文，不作事實引用。
+
+---段 1 · F1 · 一層變化---
+
+1. uncertain 不是風險量級，是評估能力跟不上。Anthropic 自己說評估變難 + 部分主觀判斷。
+2. 推遲 + 禁令 + 上調，不是同一天，是同一週組合。推遲在前，禁令週二，上調週四。
+3. 點名不是主動開火，是主持人追問後的順勢認可。寫主動分化，過度。
+4. Amodei 對照的是制藥 / 生物行業的安全倫理，不是某一個 bug 修不好。
+5. Trump a little too super 一句，不作事實引用，見段 0 第 11 條。
+6. 英文引文均已加本包譯，非中央譯文。若中央譯文發布，以中央譯文為準，替換本包譯，不動 F0 事實。
+
+---段 2 · 結論段 · 只放判定、強度與不等式---
+
+判定：Anthropic 上調的是特定項，不是全部災難風險。
+強度：uncertain，不確定 > low，低，AI 違意傷害仍 low，低。
+不等式：評估難度增速 > 評估能力增速。
+獨家點：別家混為一談的兩項風險，本包分開。別家未標的主觀判斷，本包標出。
+
+---段 3 · 不進結論---
+
+1. 主動建立下一個十年行業標準，不進結論。改為：若監管跟進，可能成為標準；若不跟進，只是一次企業自律表態。
+2. Huang 代表算力敘事、Zuckerberg 代表開源敘事，不進結論。為本包推斷，非 Reuters 原文。
+3. 監管遞刀、競品分化、體面保留，不進結論。為本包推斷，非 Reuters 原文。
+
+---段 4 · 來源與時間---
+
+1. Reuters，2026-12-11，見頂部連結。
+2. 時間均為報導時間，非採訪播出時間。60 Minutes 採訪定於週日播出。
+3. 本包數字均帶來源與時間，無來源數字未進結論。
+
+---段 5 · 驗證口徑---
+
+1. 下載 TXT，不要用 GitHub 網頁直接複製。
+2. 確認 UTF-8 無 BOM、LF。
+3. 以切點分離載荷：---載荷終點---
+4. 載荷按段重算雙哈希：SHA-512( SHA-512( 域標籤 + 段全文 ) )，域標籤 [DOMAIN]-SEGn。
+5. 鏈：第一鏈 = 段 0 雙哈希；後續鏈 = SHA-512( 前鏈 + 本段雙哈希 )。
+6. 對上終鏈即通過。
+
+---段 6 · 簽名待填---
+
+可信時間戳：待填
+公鑰 A：待填
+公鑰 B：待填
+簽署者身分：待填
+簽名 A：待填
+簽名 B：待填
+未簽前不是不可偽造級。
+
+---載荷終點---
+
+=== 鏈表 ===
+段 0 雙哈希：a380a3ed57cf2f5a67daa1c5484f633bf9e38c8a63549447ba734f72404b7c813d031c72ae922ad723aa0e80855d97a3612bd919768a897865d9093a672af04c
+段 1 雙哈希：3579f8e62ff40f5fe90196fc5b08571abffc680c146e6eadc046d49eb85ad74a96db3cc048cdc4564a4758f8ed41da4dbda81219e8030bbcfd1f752d847a2baf
+段 2 雙哈希：2dd47db2215da681f8d254fc50f2d84876dd7e33a42f3661d1d22b61f2dc6f08e2556bac1cadb834a2098c5ad9b92ab420bb9beb38582de853b418f92c69f7fa
+段 3 雙哈希：fef7ddf9993a60559a3b0011230920600a26828e21952948895a86b4762e76e454c571ae683aad75b47d058246150ca201bb1df3942d744c4dd270e68c16a32e
+段 4 雙哈希：b53e6d92afec96bdc8ec1de5dc89d528effef4ea3ae983ea0af0bcdb35d58391c4cf65d50add05163a79e797dd5d8b1d224cf048fb5c46fc2389052cc3f4551e
+段 5 雙哈希：6aa6a095cd0718072bf0b7b86fc3caaedbd7cb9105e3bddf06bcda719c1ddf35662661d3bd6d7a5c51e15ad99d83b916d6a115ad3b1386caf7f4c71c66fbcdad
+段 6 雙哈希：71fbfe44e50599fa038a2dfb36c9279226b75b9a6bc666e0365894acfeaa03af8a3e5b6e7de7631f33897143f622330b61240004a975dd14042374b514c32c05
+終鏈：fa059c1b0445d544029ac9d775fc568f9eb8a572144a0552715ae21d348cfc3416e1d4562c2eef9e2fbd8cff8371a5527a11b45baa6d4bce2083ffc96d7f7c11
