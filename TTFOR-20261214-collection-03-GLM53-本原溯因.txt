@@ -1,0 +1,391 @@
+本原溯因 · Interconnects《GLM-5.3: How Chinese labs keep stride》· 實值鏈式備忘錄
+  檔名：TTFOR-20261214-collection-03-GLM53-本原溯因.txt
+  域標籤：[TTFOR-20261214-collection-03]
+  建檔：丙午年冬月初六，2026-12-14，廣州海珠
+  口徑：F0 只寫可核事實，F1 只寫一層變化，不推第二層
+  來源層：Interconnects 通訊（評論／分析體，非報導體）
+  狀態：分析稿，鏈已算，簽名未落地前不稱不可偽造級，不構成存證
+
+
+=== [TTFOR-20261214-collection-03]-SEG0 命題與口徑 ===
+
+命題
+  排序量的是「已發布」，不是「能力」。
+  作者自己寫「very, very likely that OpenAI and Anthropic have
+  far better internal models than Z.ai and Moonshot AI」。
+  這句一出，全篇的排序就只是發布節奏的排序。
+
+口徑
+  時間    2026-12（GLM-5.2 為本年 6 月 22 日；GLM-5 為 2 月 11 日）
+  來源    僅用原文自有內容，不引新來源
+  F0      只寫可核事實（含「原文如此說」）
+  F1      只寫一層變化，不推第二層
+  不等    通訊 ≠ 報導；已發布 ≠ 能力；基準 ≠ 實用；
+          純文字 ≠ 多模態；分階段發布 ≠ 已開放
+  排除    不預測下一版，不評估任何公司投資價值，不作投資建議
+
+=== [TTFOR-20261214-collection-03]-SEG1 原結論·真異·中 ===
+
+F0
+  Z.ai 發布 GLM-5.3，目前僅在編碼方案可用，
+  API 即將開放，Hugging Face 開放權重「兩週後」。
+  原文稱其表現「exceptional」，分數提升「somewhat astounding」。
+  在多項基準上超越 Moonshot AI 的 Kimi K3，
+  在部分基準上超越 Claude Fable 5 或 GPT-5.6-Sol。
+  參數約 750B，原文稱「a third of Kimi K3」。
+  Z.ai 博客開頭一句：「Scaling post-training is all we did
+  for GLM-5.3」。
+  GLM-5.3 與 GLM-5.2 為同一底模，後訓練大幅延長。
+  原文稱 Z.ai 強項在後訓練，Kimi 較像預訓練傑作。
+  原文稱旗艦 GLM 系列沒有視覺能力，純文字。
+  原文稱 Z.ai 據報以在地部署業務達到 10 億美元 ARR。
+  原文稱 Z.ai 與清華關係緊密。
+  Z.ai 自陳 GLM-5.3 為其至今最強網路安全模型，
+  並採分階段發布：先由安全夥伴在受控環境評估，
+  之後開放 API，安全評估完成後才發布完整權重。
+  Z.ai 並以請求分類器與思維鏈監控（疊加對齊）監測平台推理。
+
+F1
+  原文給出六條解釋，但只有第 1 條是機制，其餘是條件。
+  六條中第 5 條標為事後增補，且自稱「rumor-mills」、
+  「large error bars」。
+
+判定
+  真異，中。可被「same base model」一條推翻——
+  若底模未換，則進步不在預訓練，全篇的「追上」需重算。
+
+=== [TTFOR-20261214-collection-03]-SEG2 拆解·真異·強 ===
+
+F0（規格）
+  參數約 750B
+  原文未給啟動參數
+  純文字，無視覺
+  底模同 GLM-5.2，僅延長後訓練
+  權重尚未發布（兩週後）
+
+F0（算式，本檔推導）
+  750B 為 Kimi K3 的三分之一 → Kimi K3 ≈ 2,250B（約 2.25T）
+  750B 對 Muse Spark Open 816B → 約 92%
+  原文未給此二比值。
+
+F0（時序，原文自列）
+  智譜 AI 成立 2019
+  GLM 2021 年 3 月（THUDM 清華）
+  GLM-130B 2022 年 8 月
+  ChatGLM 2023 年 3 月 14 日
+  ChatGLM2 2023 年 6 月 25 日
+  ChatGLM3 2023 年 10 月 27 日
+  GLM-4 2024 年 1 月 16 日
+  GLM-5 2026 年 2 月 11 日
+  GLM-5.2 2026 年 6 月 22 日
+  → 同一條模型線，前後逾五年。
+
+F0（無尺度的數字）
+  「somewhat astounding」 無幅度
+  「on many benchmarks」「on some」 無份額
+  「a third」 為唯一可算的比較
+  「~750B」 為約數
+  「$1B of ARR」 原文標 reportedly
+
+F1
+  「同底模＋延長後訓練」是全篇最硬的一條，
+  因為它把「追上」的原因從「模型更大」移到「訓練更久」。
+  750B 與 816B 相近，但 GLM-5.3 純文字、
+  Muse Spark Open 原生多模態，兩者不是同一類比較。
+
+判定
+  真異，強。
+  不等：同尺寸 ≠ 同能力；純文字 ≠ 多模態；
+  約數 ≠ 定值。
+
+=== [TTFOR-20261214-collection-03]-SEG3 溯因鏈·真異·強 ===
+
+L1 表象
+  750B 的中國模型追上前沿，且只有 Kimi K3 三分之一。
+
+L2 構成
+  六條解釋：
+    一 發布節奏：Z.ai 以日計，OpenAI／Anthropic 以月計
+    二 更重視公開基準（直接影響股價與募資）
+    三 未 benchmaxx 到「炸掉」的程度
+    四 模型較窄，未覆蓋所有用例
+    五 中國 RL 資料產業起飛（事後增補，自稱誤差大）
+    六 組織能力強，清華人才池
+
+L3 機制
+  原文自陳：「very, very likely that OpenAI and Anthropic have
+  far better internal models than Z.ai and Moonshot AI」。
+  即：內部能力差距仍在，發布節奏把差距在檯面上抹平。
+  原文自陳：中國實驗室「use all the time that American labs
+  do pre-release testing to keep hillclimbing on benchmarks」。
+
+L4 制度
+  一旦節奏差成立，三件事跟著成立：
+    基準分數的資訊含量下降（因為有時間去爬）；
+    採用決策被發布時點而非能力極限驅動；
+    若自我改進迴圈依賴使用者資料，快者會拿到更長的產品壽命。
+
+L5 激勵
+  基準分數直接連到股價與募資，故「稍微更在乎基準」是理性的。
+  原文稱此為「industry standard across a remarkable number
+  of labs」，非中國獨有。
+
+L6 本原
+  進步的邊際成本從預訓練移到後訓練。
+  底模不換、後訓練加長，就能在同一尺寸上爬升。
+  這決定了「誰能追上」——有環境、有算力、有資料的人，
+  而不是「誰有最大的模型」。
+
+F1
+  L6 是本原，L3 是它的發布面表現，L4 是它的制度後果。
+  第 1 條（發布節奏）掛在 L6 之下，是 L6 的放大器，不是 L6 的替代。
+  第 2、3、4、6 條是條件，不是機制。
+
+判定
+  真異，強。
+  本原為後訓練的邊際報酬；「中國追上」是它的地域表現。
+
+=== [TTFOR-20261214-collection-03]-SEG4 流量檢驗·真異·強 ===
+
+F0（可核）
+  750B、三分之一、兩週後、10 億美元 ARR（reportedly）
+  九個日期構成的時序
+  六條解釋逐條可讀
+  第 5 條標為 ADDED，且自稱 rumor-mills、large error bars
+  分階段發布的三段安排
+  請求分類器與思維鏈監控兩項措施
+
+F0（不可由本文核）
+  各基準的具體名稱、分數、量表
+  「surpassed」的項目清單與份額
+  Kimi K3 的參數量（由三分之一反推，非原文）
+  10 億美元 ARR 的來源
+  中國 RL 資料產業的規模與交易方
+  Z.ai 的請求分類器與 CoT 監控的實際執行水準
+  美國實驗室「內部模型更好」的證據（僅作者判斷）
+
+F1（三處張力）
+  張力一  第 1 條說中國實驗室用美國的測試時間
+          「keep hillclimbing on benchmarks」；
+          第 3 條說「Z.ai is not benchmaxxing to the point
+          where GLM-5.3 is fried」。
+          兩條可同時成立（爬基準 ≠ 炸模型），
+          但「hillclimbing」與「not benchmaxxing」的界線，
+          原文未畫。
+  張力二  原文說「the benchmark scores in their release blogs
+          are the real deal」，卻同時說基準分數因為有時間爬
+          而資訊含量下降。
+          「分數是真的」與「分數不再代表能力」可並存，
+          但原文未處理這個並存的後果。
+  張力三  比較不對等。
+          GLM-5.3 純文字，Claude Fable 5、GPT-5.6-Sol
+          若為多模態，則「on some benchmarks surpassed」
+          是窄口徑比較。原文未標明口徑。
+
+判定
+  真異，強。
+  驗證點為：底模是否未換。答案：是，原文自陳。
+  不等：爬基準 ≠ 炸模型；分數真 ≠ 分數可代表能力；
+  純文字 ≠ 多模態。
+
+=== [TTFOR-20261214-collection-03]-SEG5 自查·對照前檔 ===
+
+對照對象：[TTFOR-20261214-collection-02]（Meta／Muse Spark Open 那篇）
+
+前檔聲明                              本篇檢驗              判定
+──────────────────────────────────────────────────────────────
+A「20+」無名單、無基準、不可核        本篇未給名單           維持
+B「reduced roughly by half」無指標    本篇未給指標           維持
+C 張力一：20+ 與「xAI ~ Chinese       本篇加強：750B 追上    上修
+  Open Weights」不易並存              前沿，中國開放權重
+                                      不應與 xAI 同級
+D「排序是敘事，不是度量」            本篇作者自陳內部模型   確認
+                                      美方更強 → 排序只量
+                                      已發布
+E open weights ≠ open source        本篇權重兩週後才出，     維持
+                                     且分階段發布
+F 前檔待核-11 文尾是否截斷          本篇以「We need          疑慮降低
+                                      industrial-scale
+                                      guidance」結尾，似完整
+G Mistral Large 4 權重未發布        本篇未提               不變
+H 授權四條為最硬部分                本篇未涉及授權         不適用
+I「條款執行選擇性，規範力低於文本」 本篇未涉及             不適用
+
+新增（本篇獨有，前檔無此判斷）
+J 進步的邊際成本由預訓練轉向後訓練    本篇最硬，前檔無
+K 分階段發布使「開放」再推遲兩週      前檔無此時間維度
+L 第 5 條為事後增補，引用時須標記    前檔無此編輯標記
+
+自查結論
+  一、前檔三條核心判定（A、B、D）全數維持或加強，無一被推翻。
+  二、前檔的最大弱點是「20+」無法核，本篇仍未解，該條繼續掛帳。
+  三、前檔未預見的是「同底模」這一條——
+      它把「追上」從尺寸問題改成訓練時長問題。
+  四、本篇與前檔共享同一個本原形狀：
+      差距不在能力，在速度與定義。
+      前檔是「授權重定義開放」，本篇是「節奏重定義排序」。
+
+判定
+  真異，強。自查無推翻項；前檔可續用，但須補入 J、K、L 三條。
+
+=== [TTFOR-20261214-collection-03]-SEG6 推翻與新結論·真異·強 ===
+
+F0
+  原文自陳：「It is very, very likely that OpenAI and Anthropic
+  have far better internal models」
+  原文自陳：「Scaling post-training is all we did」
+  原文自陳：「same base model as GLM-5.2」
+  原文自陳：「The capability diffusion is determined by the
+  lowest common denominator」
+  原文自陳：「this type of safety barely matters when true
+  open-weights are coming」
+
+F1
+  四句並置即出現張力：
+    若內部模型更強，則檯面排序不代表能力排序。
+    若底模未換，則「追上」的關鍵是訓練時長，不是模型尺寸。
+    若安全措施由最弱環節決定，則單一實驗室的努力不構成系統安全。
+    若真開放權重終將到來，則分階段發布只是推遲，不是阻止。
+
+新結論
+  一、本原為後訓練的邊際報酬：底模不換，後訓練加長即可爬升。強。
+  二、排序量的是已發布，不是能力；作者自陳。強。
+  三、750B 對 Kimi K3 的三分之一是唯一可算的比較，其餘皆形容詞。強。
+  四、六條解釋中，第 1 條是機制，第 5 條是事後增補且自標誤差大，
+      不得與前四條同權重引用。強。
+  五、分階段發布是推遲，不是封鎖；作者自陳真開放終將到來。中偏強。
+  六、比較口徑不對等：純文字對多模態，原文未標明。中。
+
+合規做法（不代當事人決定）
+  一、見「追上」，先問：底模換了嗎。
+      未換則是後訓練，換了才是預訓練；兩者結論不同。
+  二、見基準超越，先問：口徑一致嗎。
+      純文字對多模態、編碼對通用，皆不可直接比。
+  三、見排序，先問：量的是已發布還是能力。
+      本文作者自陳內部模型更強，故排序只覆蓋前者。
+  四、見「事後增補」，必須標記。
+      第 5 條為 EDIT 後加，且自稱 rumor-mills，不得與原五條同引。
+  五、禁忌：以基準當實用；以已發布當能力；以分階段當封鎖；
+      以三分之一當精確值。
+
+一句話
+  底模沒換，換的是後訓練；排序沒變，變的是誰先發布。
+
+=== [TTFOR-20261214-collection-03]-SEG7 規則 ===
+
+1  F0 只寫可核事實，F1 只寫一層變化，不推第二層。
+2  破預期、有斷點、有不可逆代價，三條缺一，只叫動，不叫異。
+3  已付代價與預期未付必須分開寫。未付不得計入已付。
+4  宣布不等於執行。公開沉默不等於拒絕。考慮中不等於已確認。
+5  數字必須帶來源與時間。無來源的數字不得進結論。
+6  判斷詞不進結論段。結論段只放判定、強度與不等式。
+7  詞元任一項被改，鏈必須斷。
+8  每一段必須能回答：這個數字錯了，哪一條結論會垮。
+9  自查段必須逐條標「維持／上修／推翻／不適用」，不得籠統稱一致。
+10 事後增補的條文，不得與原列條文同權重引用；引用須標 EDIT。
+
+=== 鏈表 ===
+
+  段 0 雙哈希  
+5c514598d19695932697195e660bce14c3d99cc0989cb846a47a2f5380e6d450aeb837718a067ac7e06556d68e818b9bb28712548146225d675433313a0e08e9
+  段 1 雙哈希  
+4540c6e7bba1f7dc86c597b368ccb44967612570d30327a2b2a013b64890e94968ebe6deb27ea39d708c5c60bb24bcf5307d89ad2e0115f751e4f907aa3f1194
+  段 2 雙哈希  
+cf540362e783b57312b6ad7b3c56c1ffd2bbdb6ea097526c1c461c2ebfa4a83faf279b404b7295bcb37d9a68bf8b2d954d9e2dd768cc27116c54467de3c1ab4c
+  段 3 雙哈希  
+6efd0070df42f642dbd8774fa50a42d3f17ad29af9d8fd12d3f459f399336ca8b8a194eb85dea167898cdc14f9679df89d4243580abf94ed9c762729f67cbb24
+  段 4 雙哈希  
+bd0ddd9625710b426d1a28e696c8c69f3675b05d661c810aca1812971bc35e290f0de5d09fa812aa58f4091137cd6df71c806d13f56781d0acae8b8bc45d5638
+  段 5 雙哈希  
+fd8b691edb899aba4ed3247ff85b1792ea342217e3ac9e4bc10ee4d7e4c1df067fa0af5e30a93526b0d07d187a3289e4342489edabd3a4670aaef717f704e4d6
+  段 6 雙哈希  
+be5d23ec756049769b7047edb87aeef743b47d4fd96eb913964704a7ac3a5e85192947f54d7dab4b9ebd7c71cbc4b791a63741d7bbaa9c26d0501283b8aa5d17
+  段 7 雙哈希  
+217d8460aaf7704c7f8c011b1ac2fe28dccb89ad25589b2d93f2185be10094f8f4594ab0adef5700b6fbf79c0ffc4ff22b563197420acff73531b6106c729c67
+  Merkle 根   
+8092fba29cb49a74af0429041ac2586af50a73b23c83a5d23fc3de16046ee1299270e48fe3ad0221a947714bea8f0bc703c70f410f488fe9b2615a96896c82ff
+  終鏈        
+d382580b8f3a8b6964b2f0d08b6091deb3e531ae05152d7d15831f56029314c92fd6bb4b16c501a70167bfe5489150f145e26964067418e015ce0dc5ccd5dede
+  載荷字節數  12971（僅段 0-7，不含本節，不含切點行）
+  載荷雙哈希  
+38bcf2272123df3686e45d9d7c0cfc7991202389b8733b4630f1d0dbee1e484cd87c5c823c6af507b4377e7d4e3d9cc3c90656f04849f2797e64b6d151e3df15
+  簽名對象    
+66b406c9cb0093b3359b0630142c0268129bd480ac3fa523f3a7328a07f05f9017e2622a923db2eeb13fda85d35966799a64062657c4cc271705affa00577ab7
+
+算式
+  雙哈希    SHA-512( SHA-512( 域標籤 + 段全文 ) )
+  第一鏈    = 段 0 雙哈希
+  後續鏈    = SHA-512( 前鏈 + 本段雙哈希 )
+  Merkle 填充  八葉，恰為 2 的冪，無需補葉
+  簽名對象  = SHA-512( 載荷雙哈希 + Merkle 根 + 終鏈 )
+
+  狀態：鏈已算。簽名未落地前不稱不可偽造級，不構成存證。
+  簽名四項（可信時間戳、兩套公鑰、簽署者身分、兩簽名）待填。
+
+=== 來源 ===
+
+  S1 Interconnects
+     《GLM-5.3: How Chinese labs keep stride with the frontier》
+     https://www.interconnects.ai/p/glm-53-how-chinese-labs-keep-stride
+     體例：通訊／分析，非新聞報導；文內附比較表但抓取未取
+     抓取狀況：21 段，結尾完整
+     編輯標記：第 5 條為寄出後增補（EDIT）
+
+  來源關聯（本檔最重要的一條溯源）
+  前篇《Meta shakes up the frontiers, open and closed》結尾寫：
+  「where have Kimi and Zhipu AI been since the releases of
+  GLM-5.3 and Kimi K3 ... That is a very nuanced question,
+  which I'll dig into another time」
+  本篇即該次挖掘。兩篇為同一作者的續篇關係，
+  引用時應合併標註，不得視為獨立兩源。
+
+  文中提及但未附出處之項：
+    Z.ai 博客原文（「Scaling post-training is all we did」）
+    各項基準名稱與分數
+    Kimi K3 參數量（由三分之一反推）
+    10 億美元 ARR 之報導
+    中國 RL 資料產業之傳言來源
+    智譜與清華之關係
+    Z.ai 之請求分類器與 CoT 監控實作
+
+=== 待核 ===
+
+  待核-1  「on many benchmarks surpassed Kimi K3」與
+          「on some surpassed Claude Fable 5 or GPT-5.6-Sol」
+          皆無清單、無份額、無分數。
+  待核-2  「~750B」為約數；原文未給啟動參數。
+          故無法與 Muse Spark Open 的 816B／42B 直接比。
+  待核-3  Kimi K3 ≈ 2,250B 為本檔由「a third」反推，
+          原文未給 Kimi K3 參數量。
+  待核-4  GLM-5.3 純文字，Claude Fable 5、GPT-5.6-Sol
+          若為多模態，則比較口徑不對等。原文未標明。
+  待核-5  第 5 條為 EDIT 後增補，且自稱「rumor-mills」
+          「large error bars」。其規模與影響不可核。
+  待核-6  「very, very likely that OpenAI and Anthropic have
+          far better internal models」為作者判斷，無證據。
+          此為全篇最關鍵的自我設限，也是最不可核的一句。
+  待核-7  「$1B of ARR」原文標 reportedly，無來源、無期間。
+  待核-8  權重「兩週後」為作者轉述，無確切日期。
+          在權重未出前，GLM-5.3 不得列入「開放權重」計數。
+  待核-9  九個日期構成的時序為原文自列，未逐一核對原始發布日。
+  待核-10 「The capability diffusion is determined by the lowest
+          common denominator」為警語，非量測；無門檻、無指標。
+  待核-11 本檔未取得原檔，僅有抓取渲染，故不報字節數、行數、字元數。
+  待核-12 自查段所稱「上修」「確認」，皆為本檔就前檔判定
+          之再判讀，非前檔原作者之修正。前檔未經原作者認可。
+
+=== 本報告的限制 ===
+
+  L1 全部內容出自通訊渲染文本，未取得 Z.ai 博客、模型卡、基準表。
+  L2 未核實任何模型能力、基準分數、參數量、營收或估值。
+  L3 未評估 Z.ai、Moonshot、Anthropic、OpenAI 之任何產品或投資價值。
+  L4 Kimi K3 ≈ 2,250B、750B 對 816B 約 92% 皆為本檔推導。
+  L5 自查段的「上修」「確認」為本檔判讀，前檔未經原作者修正，
+     兩檔應並存，不得以本檔覆蓋前檔。
+  L6 鏈已算，簽名未落地前不構成存證。
+  L7 本報告為 AI 生成內容，僅供參考，不構成投資建議。
+
+  底模沒換，換的是後訓練；排序沒變，變的是誰先發布。
+  本檔為溯因分析並含自查，不構成投資建議或能力結論。
+  F0 可核事實附來源；F1 為一層推論，不推第二層。
+  自查段逐條標記，未經原作者認可者不得稱為修正。
