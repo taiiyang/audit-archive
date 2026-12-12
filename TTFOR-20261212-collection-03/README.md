@@ -1,7 +1,7 @@
 # TTFOR-20261212-collection-03
 
 **域標籤：** [TTFOR-20261212-collection-03]
-**文件：** TTFOR-20261212-collection-03.txt
+**文件：** [TTFOR-20261212-collection-03.txt](./TTFOR-20261212-collection-03.txt)
 **建檔：** 丙午年冬月初四，2026-12-12，廣州海珠
 **口徑：** 北京時間
 
@@ -29,6 +29,7 @@ F0 為可核事實，附來源與時間；F1 為一層推論，不推第二層�
 - 終鏈：809992021509b3fc85c18b3da874d2ccd18ba4ecf5024f8e8bd261353efdc776305fd1f9e4f756bb1c2b8e0f7ee3bc032dfeaf7d6385531426c0eaa30e7cd4c1
 - Merkle 根：4fe909a25246fe0ca5509b7534a75196747520ba831808281a8503ca421dbf5574fc41c95d9fcad3e5d553af0f240f37f84793f71997b2419e7c94df3e8cb08c
 - 文件級 SHA-512：078d44a82798f0f0f8414a3bd8d0dcbdb2adb2841ce0d12864f361e87905d7a60698bc4d0e17884429493eedc83f03a93b6080901c2492df985499f05cc7a5d1
+- 在線驗證：[SHA-512 文件校驗工具](https://thetoolapp.com)
 
 ## 狀態
 
@@ -37,6 +38,6 @@ F0 為可核事實，附來源與時間；F1 為一層推論，不推第二層�
 
 ## 文件列表
 
-- TTFOR-20261212-collection-03.txt — 正文
-- TTFOR-20261212-collection-03.pdf — PDF 版
-- README.md — 本文件
+- [TTFOR-20261212-collection-03.txt](./TTFOR-20261212-collection-03.txt) — 正文
+- [TTFOR-20261212-collection-03.pdf](./TTFOR-20261212-collection-03.pdf) — PDF 版
+- [README.md](./README.md) — 本文件
