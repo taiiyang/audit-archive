@@ -56,7 +56,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 | 序 | 主題 | 文件夾 | 終鏈 | 狀態 |
 | --- | --- | --- | --- | --- |
 | 1 | Friedman 專欄 · AI Emergency · 鎖沒破時程破了 | [TTFOR-20261214-collection-01/](TTFOR-20261214-collection-01/) | dd64f1b1...edcee6 | 已鎖 |
-| 2 | 待填 | [TTFOR-20261214-collection-02/](TTFOR-20261214-collection-02/) | 待填 | 待上傳 |
+| 2 | Interconnects · Meta 開放與閉源 · 權重開了授權關了 | [TTFOR-20261214-collection-02/](TTFOR-20261214-collection-02/) | 43133acd...df5d67 | 已鎖 |
 | 3 | 今日快訊 · 冬月初六 | [TTFOR-20261214-collection-03/](TTFOR-20261214-collection-03/) | 待填 | 待上傳 |
 
 > 包：[TTFOR-20261214-冬月初六](TTFOR-20261214-冬月初六.md) · 進行中 · 1/3 已鎖
