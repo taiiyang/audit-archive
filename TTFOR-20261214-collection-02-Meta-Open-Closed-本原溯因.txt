@@ -1,0 +1,330 @@
+本原溯因 · Interconnects《Meta shakes up the frontiers, open and closed》· 實值鏈式備忘錄
+  檔名：TTFOR-20261214-collection-02-Meta-Open-Closed-本原溯因.txt
+  域標籤：[TTFOR-20261214-collection-02]
+  建檔：丙午年冬月初六，2026-12-14，廣州海珠
+  口徑：F0 只寫可核事實，F1 只寫一層變化，不推第二層
+  來源層：Interconnects 通訊（評論／分析體，非報導體）
+  狀態：分析稿，鏈已算，簽名未落地前不稱不可偽造級，不構成存證
+
+
+=== [TTFOR-20261214-collection-02]-SEG0 命題與口徑 ===
+
+命題
+  「開放」是授權的函數，不是權重的函數。
+  本文全篇談 open-weight，最強的證據卻是那四條授權限制。
+
+口徑
+  時間    2026-12（文內提及 Kimi K3 七月十六日、GLM-5.3 八月十八日）
+  來源    僅用原文自有內容，不引新來源
+  F0      只寫可核事實（含「原文如此說」）
+  F1      只寫一層變化，不推第二層
+  不等    通訊 ≠ 報導；評論 ≠ 數據；排序 ≠ 度量；
+          open weights ≠ open source；發布 ≠ 可用
+  排除    不預測估值，不評估任何公司投資價值，不作投資建議
+
+=== [TTFOR-20261214-collection-02]-SEG1 原結論·真異·中 ===
+
+F0
+  Meta 以 Muse Spark Open 取得美國開放權重模型首位，
+  原文稱「by quite some margin」。
+  Reflection 首個模型 Beam 亦相關。
+  Mistral Large 4 宣布，Intelligence Index 分數 38，權重尚未發布。
+  原文稱：若無上述兩模型，
+  「there would be 20+ open-weight models built and released by
+  Chinese companies better than the best Western models」。
+  原文稱：美中之間最佳模型差距「reduced roughly by half」。
+  Meta 另發布閉源前沿模型 Muse Wonder 與 Muse Wonder Full，
+  傳統基準上僅次於 Anthropic Opus 5.5，
+  與 OpenAI GPT-6-Astra 或 Google Gemini-4-Argon 相當。
+  原文稱 Meta 是唯一同時擁有前沿開放與閉源模型的美國公司。
+  原文給出排序：
+    Anthropic > OpenAI > Meta ~ Gemini > xAI ~ Chinese Open Weights
+    > U.S. Open Weights
+  原文稱 Meta 估值低於 2 兆美元，
+  Anthropic 即將 IPO 且價位相當，
+  「One of the two valuations needs to correct massively」。
+
+F1
+  原文的核心不是「誰第一」，而是「開放的定義正在被授權改寫」。
+  若只讀排序，會讀成一份戰力表；
+  若讀授權四條，會讀成一份封閉聲明。
+
+判定
+  真異，中。可被「open weights ≠ open source」一條推翻。
+
+=== [TTFOR-20261214-collection-02]-SEG2 拆解·真異·強 ===
+
+F0（模型規格，引自 Hugging Face 模型卡）
+  總參數 816B，啟動參數 42B
+  上下文 1M tokens
+  原生多模態，面向編碼與 agentic 工作
+  開放版本另加安全後訓練
+  官方建議作為整體系統一部分部署，另加護欄
+
+F0（算式）
+  42B ÷ 816B ＝ 5.15%
+  → 每 token 啟動約 5.15% 的參數
+  原文未給此數，為本檔推導。
+
+F0（定位）
+  高於 GLM 5.2
+  接近 DeepSeek V4.1 Flash
+  落後 GLM 5.3 或 Kimi K3
+  原文稱「squarely good enough to slot right into this」
+
+F0（無尺度的數字）
+  「20+」 開放權重中國模型優於最佳西方模型——無名單、無基準、無日期
+  「roughly by half」 差距減半——無指標、無起訖點、無量測法
+  「index score of 38」 無量表說明
+  「by quite some margin」 無幅度
+  「~」 與「>」 混用於同一排序，無權重
+
+F1
+  原文的排序與數字是兩種體裁：
+    排序是敘事，用來給方向感；
+    數字是零散的，用來給質感。
+  兩者不互相支撐。
+  「20+」與「差距減半」若同時成立，則「減半」的基準必須極低，
+  而原文未給該基準。
+
+判定
+  真異，強。
+  不等：排序 ≠ 度量；形容詞 ≠ 幅度；無基準的減半 ≠ 可驗的減半。
+
+=== [TTFOR-20261214-collection-02]-SEG3 溯因鏈·真異·強 ===
+
+L1 表象
+  Meta 以 Muse Spark Open 拿下美國開放權重首位，開放陣營變天。
+
+L2 構成
+  三條並列：開放模型（Muse Spark Open、Beam）、
+  閉源模型（Muse Wonder、Wonder Full）、
+  授權條款（四條限制）。
+
+L3 機制
+  原文自陳：此授權「in the true open source software corner
+  of the world makes this model extremely not open-source」。
+  即：開放的是權重，封閉的是使用。
+
+L4 制度
+  四條限制：
+    一 產品須標示「Built with Muse」
+    二 月營收逾 2,000 萬美元者須另取授權
+    三 須同意可接受使用政策
+    四 上述均及於輸出與衍生，含合成資料的法律灰色
+  第三條使「open source」在嚴格定義下不成立。
+
+L5 激勵
+  原文自陳：顯示條款「almost no one complies」；
+  Meta 「will only likely go after egregious violations」。
+  → 條款存在，但執行選擇性。
+  條款的實際效力低於其文本效力。
+
+L6 本原
+  開放是授權的函數，不是權重的函數。
+  權重下載得到，不等於可以用；可以用，不等於可以商用；
+  可以商用，不等於可以衍生。
+  四條限制把這三層分別鎖住，故「開放」一詞在此處只覆蓋第一層。
+
+F1
+  L6 是本原，L3 是它的自陳，L4 是它的條文，L5 是它的實效。
+  排序掛在 L6 之下，不改變 L6。
+
+判定
+  真異，強。
+  本原為授權對「開放」一詞的重新定義；
+  首位、減半、排序都是它的敘事外殼。
+
+=== [TTFOR-20261214-collection-02]-SEG4 流量檢驗·真異·強 ===
+
+F0（可核）
+  四條授權限制逐條可核，是全篇最硬的部分
+  816B／42B／1M 三個規格
+  Kimi K3 七月十六日、GLM-5.3 八月十八日兩個日期
+  2,000 萬美元月營收門檻
+  200+ 直屬下屬
+  五家名單：Anthropic、OpenAI、Meta、Gemini、xAI
+  低於 2 兆美元估值
+
+F0（不可由本文核）
+  Artificial Analysis Intelligence Index 的量表與方法
+  「20+」模型的具體名單
+  「差距減半」的起訖與量測
+  Reflection Beam 的分數與權重狀態
+  Mistral Large 4 的權重發布時間
+  Anthropic 的 IPO 定價與時程
+  Meta 內部組織與 Alex Wang 的直屬數
+
+F1（三處張力）
+  張力一  「20+ 中國模型優於最佳西方模型」與排序中
+          「xAI ~ Chinese Open Weights」不易並存。
+          若前者為真，中國開放權重不應與 xAI 同級。
+  張力二  原文稱 Muse Spark Open「strongest American-made
+          open model by quite some margin」，卻又說它落後
+          GLM 5.3 與 Kimi K3。
+          兩句可同時成立，但「margin」因此沒有參照點。
+  張力三  價值判斷與技術判斷混寫。
+          「One of the two valuations needs to correct massively」
+          是估值斷言，不是模型結論，卻置於同一篇內。
+
+判定
+  真異，強。
+  驗證點為：四條授權是否使 open source 不成立。
+  答案：是，且作者自己寫下「extremely not open-source」。
+  不等：open weights ≠ open source；下載 ≠ 可用。
+
+=== [TTFOR-20261214-collection-02]-SEG5 推翻與新結論·真異·強 ===
+
+F0
+  原文標題：Meta shakes up the frontiers, open and closed
+  原文自陳：授權使模型「extremely not open-source」
+  原文自陳：顯示條款「almost no one complies」
+  原文自陳：Meta 只會追究「egregious violations」
+  原文自陳：對安全調參的推論是「much more likely」，屬推測
+
+F1
+  三處並置即出現張力：
+    若授權使其不開放，則「開放陣營變天」的說法需改寫為
+    「權重陣營變天」。
+    若條款無人遵守，則條款的規範力低於其宣示意義。
+    若安全調參是推測，則「此模型是否為降級版」仍屬未定，
+    而原文以推測語氣帶過。
+
+新結論
+  一、本原為授權重定義「開放」：權重開放、使用封閉、衍生有疑。強度：強。
+  二、四條限制是全篇唯一可逐條核驗的內容。強度：強。
+  三、排序、20+、減半、margin 皆無度量，屬敘事。強度：強。
+  四、條款執行選擇性，故規範力低於文本。強度：中偏強。
+  五、估值斷言與模型結論混寫，屬體裁混用。強度：中。
+  六、安全調參的版本歸屬為推測，原文已自標「likely」，本檔不升格。強度：中。
+
+合規做法（不代當事人決定）
+  一、讀開放模型新聞，先找授權條款，不先看基準分數。
+      條款決定能不能用，分數決定值不值得用。
+  二、見「open weights」，問三層：可下載？可商用？可衍生？
+      三層不同時成立，就不是開源。
+  三、見排序，問：有沒有指標、有沒有權重、有沒有日期。
+      三者缺一，只能記為敘事。
+  四、見「20+」「減半」「margin」，問：基準在哪，誰量的。
+      無基準者，不得進結論。
+  五、禁忌：以 open weights 當 open source；以排序當度量；
+      以估值斷言當模型結論；以推測當已證。
+
+一句話
+  權重開了，授權關了；開放一詞只覆蓋第一層。
+
+=== [TTFOR-20261214-collection-02]-SEG6 規則 ===
+
+1  F0 只寫可核事實，F1 只寫一層變化，不推第二層。
+2  破預期、有斷點、有不可逆代價，三條缺一，只叫動，不叫異。
+3  已付代價與預期未付必須分開寫。未付不得計入已付。
+4  宣布不等於執行。公開沉默不等於拒絕。考慮中不等於已確認。
+5  數字必須帶來源與時間。無來源的數字不得進結論。
+6  判斷詞不進結論段。結論段只放判定、強度與不等式。
+7  詞元任一項被改，鏈必須斷。
+8  每一段必須能回答：這個數字錯了，哪一條結論會垮。
+9  open weights 不得逕稱 open source；下載不得逕稱可用。
+10 通訊體不得按報導體引用；排序不得當度量；估值斷言不得當模型結論。
+
+=== 鏈表 ===
+
+  段 0 雙哈希  
+635543e4244e3503debb2777c9ab1a7321a955c439ad5fe67168144d5a0bf8d9ccdcc7cbdfa9d2d5dd67d7f627f9b45aab8879a2691df48d9fd78c36597689c9
+  段 1 雙哈希  
+d2cc897117e3e2efc210124d3eb47137f2b3ddfd3cce1482545183b150194a4484cb583ec1e2ce385a59c829cbdf5cae77e82444b3dbdbdda27f66f16fb28c8c
+  段 2 雙哈希  
+cb4cb4d1e393c7ff45077392c999b9cb1c142f12332770cc92d3ba6c07f448cab458cfc7e3260ddb3be66140188897cb72a6ff6baf58750b58ff793a5f8a2927
+  段 3 雙哈希  
+afb6e96c2b1466b7a0e34dd43942e99132eb6ebbcfb88109045f24cd3993fc163bfe3d5c41cb9f0cd85d5356132fe2d15c66f8fbf3cfe8d2cef88a063e57999a
+  段 4 雙哈希  
+7eb79a4a65065f19b1f1a7ea5ad81ee511700fdff70f6f0c511e7e4c4c0cbeab149a9b799e8baaa3ca1c74ad851380ec8e838de8c44b74fae58230b61014d998
+  段 5 雙哈希  
+3558ffb2f05f3284bf7515efeda0d71a32d8d010e62177d9e178ccf0d80c832d8c0e02e1e62e8bd5313a132f2e12ebb495142df77dc571f4a9c3f155a4720532
+  段 6 雙哈希  
+84104c5692bcffc10fd2e2f15bac3e49289bac3796ca247c2460c36be524b7eff390d9879c98b3461b8bfe581ea97157dc63f5db8a3c0e1d96d0458e484cf4df
+  補葉        
+235769cb9e18e7bcd8f73681439582b4d71f846d5866a764615580a9ecb822b477f5c2fb6191abcdbbc25fb400c0bbf0c338a8f24b87dd5378146e7a56c40779
+  Merkle 根   
+8d6c263efb29421da67d0a912f4d7d7908331430d5d74184645cee467c75f776b0a1be15e516f7423d61294a45693bf9a659468bc78be9843eb4591d30df5071
+  終鏈        
+43133acd1a82240e0fe5c60e777f66500c5997eabd91e36d5a83b28cbada8e7431862081d494dbd30e12372d0ceb5a7ed4fa017586256aa2bc67ef9532df5d67
+  載荷字節數  9450（僅段 0-6，不含本節，不含切點行）
+  載荷雙哈希  
+44fa24fb6baf546d54275014c4867d092ccbe390ed898b899f37f56da6cd63a8838ec083e5849c5d7c9dbecdfa9deaf3a778e17ba7e8baf009fccb0f1f8cc779
+  簽名對象    
+936e80e4160cb6aff36266932ecf6fc29f4a6b3dcd3043a1b5caaa438d573f5ccad37a7dde1048156b76197a27fd03637529069e5b44a23e9c4f509d1db36617
+
+算式
+  雙哈希    SHA-512( SHA-512( 域標籤 + 段全文 ) )
+  第一鏈    = 段 0 雙哈希
+  後續鏈    = SHA-512( 前鏈 + 本段雙哈希 )
+  Merkle 填充  七葉補一葉，補葉 = SHA-512( 0x00 + 索引 6 之葉 )
+  簽名對象  = SHA-512( 載荷雙哈希 + Merkle 根 + 終鏈 )
+
+  狀態：鏈已算。簽名未落地前不稱不可偽造級，不構成存證。
+  簽名四項（可信時間戳、兩套公鑰、簽署者身分、兩簽名）待填。
+
+=== 來源 ===
+
+  S1 Interconnects
+     《Meta shakes up the frontiers, open and closed》
+     https://www.interconnects.ai/p/meta-shakes-up-the-frontiers-open
+     體例：通訊／分析，非新聞報導；文內附基準圖但抓取未取
+     抓取狀況：25 段，文尾「Time will tell」似為結尾，
+                但不排除付費牆截斷
+
+  文中提及但未附出處之項：
+    Hugging Face 之 Muse Spark Open 模型卡
+    Artificial Analysis Intelligence Index
+    Reflection Beam
+    Mistral Large 4（index 38）
+    Muse Wonder／Wonder Full
+    Alex Wang 200+ 直屬
+    Anthropic IPO 定價
+
+=== 待核 ===
+
+  待核-1  作者身分未在抓取文本中出現。
+          Interconnects 通訊作者未於渲染頁顯示，不得逕引。
+  待核-2  「20+ open-weight models ... better than the best Western models」
+          無名單、無基準、無日期。此為全篇最強的量化主張，
+          卻是最不可核的一條。
+  待核-3  「reduced roughly by half」無指標。
+          與「20+」並存時，隱含基準極低；該基準未載。
+  待核-4  Intelligence Index 的量表、範圍、加權未載。
+          「38」不可與其他分數比較。
+  待核-5  授權四條為摘要，非原文。
+          實際條款文字、定義、例外、管轄未核。
+          「$20M per month across their entire business」的計算口徑未載。
+  待核-6  安全調參版本歸屬為推測。
+          原文用「much more likely」「If anything」，屬未定；
+          本檔不升格為事實。
+  待核-7  「almost no one complies」為作者觀察，無統計。
+          「Meta will only likely go after egregious violations」
+          為推測，非政策聲明。
+  待核-8  排序「Anthropic > OpenAI > Meta ~ Gemini > xAI
+          ~ Chinese Open Weights > U.S. Open Weights」無指標。
+          「~」與「>」混用，權重不明。
+  待核-9  估值「under $2T」與 Anthropic IPO「at the same price」
+          無日期、無來源。且「One of the two valuations needs to
+          correct massively」為作者判斷，非數據。
+  待核-10 本檔未取得原檔，僅有抓取渲染，故不報字節數、行數、字元數。
+          有別於前序有原檔之報告。
+  待核-11 文尾是否截斷未定。付費牆可能性存在，
+          結尾段「Time will tell」後或有未取內容。
+
+=== 本報告的限制 ===
+
+  L1 全部內容出自通訊渲染文本，未取得模型卡、基準、授權原文。
+  L2 未核實任何模型能力、分數、排序、公司估值或 IPO 時程。
+  L3 未評估 Meta、Anthropic、OpenAI、Google、xAI、Mistral、
+     Reflection、Kimi、智譜之任何產品或投資價值。
+  L4 42B ÷ 816B ＝ 5.15% 為本檔推導，原文未給。
+  L5 鏈已算，簽名未落地前不構成存證。
+  L6 本報告為 AI 生成內容，僅供參考，不構成投資建議。
+
+  權重開了，授權關了；開放一詞只覆蓋第一層。
+  本檔為分析，不構成投資建議、估值評估或模型能力結論。
+  F0 可核事實附來源；F1 為一層推論，不推第二層。
+  未經原文與原始文件驗證的部分，不得作為已定事實引用。
+
