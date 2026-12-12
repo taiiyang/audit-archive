@@ -55,6 +55,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 | 2026-12-14 | Friedman 專欄 · AI Emergency · 鎖沒破時程破了 | [TTFOR-20261214-collection-01/](TTFOR-20261214-collection-01/) | 10270 | dd64f1b1...edcee6 |
 | 2026-12-14 | Interconnects · Meta 開放與閉源 · 權重開了授權關了 | [TTFOR-20261214-collection-02/](TTFOR-20261214-collection-02/) | 9450 | 43133acd...df5d67 |
 | 2026-12-14 | Interconnects · GLM-5.3 · 底模沒換後訓練換了 | [TTFOR-20261214-collection-03/](TTFOR-20261214-collection-03/) | 12971 | d382580b...dede |
+| 2026-12-14 | ISO 13133 · e-CNY · 定義權已取得安全未證 | [TTFOR-20261214-collection-04/](TTFOR-20261214-collection-04/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/TTFOR-20261214-collection-04) | bc7da6a3...f6c9b | 已鎖 |
 
 > 包：TTFOR-20261214-冬月初六 · 已封版 · 3/3 已鎖 · -01 Friedman / -02 Meta / -03 GLM-5.3
 
