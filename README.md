@@ -56,7 +56,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 | 2026-12-14 | Interconnects · Meta 開放與閉源 · 權重開了授權關了 | [TTFOR-20261214-collection-02/](TTFOR-20261214-collection-02/) | 9450 | 43133acd...df5d67 |
 | 2026-12-14 | Interconnects · GLM-5.3 · 底模沒換後訓練換了 | [TTFOR-20261214-collection-03/](TTFOR-20261214-collection-03/) | 12971 | d382580b...dede |
 
-> 包：[TTFOR-20261214-冬月初六](TTFOR-20261214-冬月初六.md) · 進行中 · 1/3 已鎖
+> 包：[TTFOR-20261214-冬月初六](TTFOR-20261214-冬月初六.md) · 進行中 · 3/3 已鎖
 
 ## 規則
 
