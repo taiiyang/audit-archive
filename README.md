@@ -46,6 +46,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 | 2026-12-12 | 本原溯因 · 2026-12-12 只收四信號 · 躺著守 | [TTFOR-20261212-collection-09/](TTFOR-20261212-collection-09/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/TTFOR-20261212-collection-09) | fd352473...82364d | 待填 |)
 | 2026-12-12 | 本原溯因 · 2026-12-12 只收四信號 · 躺著守 | [TTFOR-20261212-collection-09/](TTFOR-20261212-collection-09/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/TTFOR-20261212-collection-09) | fd352473...82364d | 已鎖 |
 | 2026-12-13 | 今日快訊 · 冬月初五 · 十域七十六條 | [TTFOR-20261213-collection-10/](TTFOR-20261213-collection-10/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/TTFOR-20261213-collection-10) | 9d775c5f...62fac7b | 已鎖 |
+| 2026-12-13 | 三五一室 · 丙午冬月初五 · 實值 · 廣州海珠 · 合集 | [TTFOR-20261213/](TTFOR-20261213/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/TTFOR-20261213) | 75cb4082...e3a7e2 | 已鎖 |
 
 ## 規則
 
