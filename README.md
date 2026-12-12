@@ -48,16 +48,13 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 | 2026-12-13 | 今日快訊 · 冬月初五 · 十域七十六條 | [TTFOR-20261213-collection-10/](TTFOR-20261213-collection-10/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/TTFOR-20261213-collection-10) | 9d775c5f...62fac7b | 已鎖 |
 | 2026-12-13 | 三五一室 · 丙午冬月初五 · 實值 · 廣州海珠 · 合集 | [TTFOR-20261213/](TTFOR-20261213/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/TTFOR-20261213) | 75cb4082...e3a7e2 | 已鎖 |
 
-# TTFOR-20261214-冬月初六 · 明日更新表
+## TTFOR-20261214-冬月初六
 
-**建檔：** 丙午年冬月初六，2026-12-14（北京）
-**狀態：** 進行中，1 條已鎖
-
-| 序 | 主題 | 文件夾 | 終鏈 | 狀態 |
+| 日期 | 主題 | 文件夾 | 載荷 | 終鏈 |
 | --- | --- | --- | --- | --- |
-| 1 | Friedman 專欄 · AI Emergency · 鎖沒破時程破了 | [TTFOR-20261214-collection-01/](TTFOR-20261214-collection-01/) | dd64f1b1...edcee6 | 已鎖 |
-| 2 | Interconnects · Meta 開放與閉源 · 權重開了授權關了 | [TTFOR-20261214-collection-02/](TTFOR-20261214-collection-02/) | 43133acd...df5d67 | 已鎖 |
-| 3 | 今日快訊 · 冬月初六 | [TTFOR-20261214-collection-03/](TTFOR-20261214-collection-03/) | 待填 | 待上傳 |
+| 2026-12-14 | Friedman 專欄 · AI Emergency · 鎖沒破時程破了 | [TTFOR-20261214-collection-01/](TTFOR-20261214-collection-01/) | 10270 | dd64f1b1...edcee6 |
+| 2026-12-14 | Interconnects · Meta 開放與閉源 · 權重開了授權關了 | [TTFOR-20261214-collection-02/](TTFOR-20261214-collection-02/) | 9450 | 43133acd...df5d67 |
+| 2026-12-14 | Interconnects · GLM-5.3 · 底模沒換後訓練換了 | [TTFOR-20261214-collection-03/](TTFOR-20261214-collection-03/) | 12971 | d382580b...dede |
 
 > 包：[TTFOR-20261214-冬月初六](TTFOR-20261214-冬月初六.md) · 進行中 · 1/3 已鎖
 
