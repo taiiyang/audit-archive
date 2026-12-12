@@ -1,7 +1,7 @@
 # TTFOR-20261212-collection-07
 
 **域標籤：** [TTFOR-20261212-collection-07]
-**文件：** [TTFOR-20261212-collection-07.Root-Cause.Trace.txt](./TTFOR-20261212-collection-07.Root-Cause.Trace.txt)
+**文件：** [TTFOR-20261212-collection-07-本原溯因.txt](./TTFOR-20261212-collection-07-本原溯因.txt)
 **建檔：** 丙午年冬月初四，2026-12-12，07:00（北京）
 **口徑：** 北京時間
 
