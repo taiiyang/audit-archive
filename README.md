@@ -37,6 +37,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 | --- | --- | --- | --- | --- |
 | 2026-12-12 | Anthropic 上調災難風險 · 實值鏈式 | [TTFOR-20261212-collection-01/](TTFOR-20261212-collection-01/) | 見資料夾 | fa059c1b...ffc96d7f7c11 |
 | 2026-12-12 | 美參議院通過支出法案、避免政府停擺 · 實值鏈式 | [TTFOR-20261212-collection-02/](TTFOR-20261212-collection-02/) | 見資料夾 | 3f2d2df6...cd9999 |
+| 2026-12-12 | 本源溯因 · 684 枚 BTC 公開暴露 · 實值鑄式 | [TTFOR-20261212-collection-03/](TTFOR-20261212-collection-03/) | 見資料夾 | 80999202...d4c1 |
 
 ## 規則
 
