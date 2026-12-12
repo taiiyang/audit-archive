@@ -43,6 +43,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 | 2026-12-12 | 本原溯因 · MiniMax 內部模型小測傳聞 · 可信度評估與背景推演 · 實值鏈式 | [TTFOR-20261212-collection-06/](TTFOR-20261212-collection-06/) | 見資料夾 | 413455ea...59759ac4 |
 | 2026-12-12 | 本原溯因 · Sam Altman「奇點前夜」訪談 · 實值鏈式 | [TTFOR-20261212-collection-07/](TTFOR-20261212-collection-07/) | 見資料夾 | 6dfbdfa8...c64a7 |
 | 2026-12-12 | 本原溯因 · 佳士得 2026 年 85 億美元成交額 · 實值鏈式 | [TTFOR-20261212-collection-08/](TTFOR-20261212-collection-08/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/TTFOR-20261212-collection-08) | c84e6b95...d1a7aca | 19f6b2d |
+| 2026-12-12 | 本原溯因 · 2026-12-12 只收四信號 · 躺著守 | [TTFOR-20261212-collection-09/](TTFOR-20261212-collection-09/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/TTFOR-20261212-collection-09) | fd352473...82364d | 待填 |)
 
 ## 規則
 
