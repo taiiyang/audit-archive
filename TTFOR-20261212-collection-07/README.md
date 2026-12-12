@@ -28,6 +28,7 @@ F0 為可核事實，附來源與時間；F1 為一層推論，不推第二層�
 ## 文件列表
 
 - [TTFOR-20261212-collection-07-本原溯因.txt](./TTFOR-20261212-collection-07-本原溯因.txt) — 倉庫正本
+- [TTFOR-20261212-collection-07-本原溯因.pdf](./TTFOR-20261212-collection-07-本原溯因.pdf) — 倉庫 PDF 版
 - `TTFOR-20261212-collection-07.Root-Cause.Trace.txt` — Release 附件
 - `TTFOR-20261212-collection-07.Root-Cause.Trace.pdf` — Release 附件 PDF 版
 - [README.md](./README.md) — 本文件
