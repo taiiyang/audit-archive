@@ -78,7 +78,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 | 2026-12-13 | 只收不發-10 · 4 條真信號，其餘當噪音 | [只收不發-20261213-10/](只收不發-20261213-10/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/只收不發-20261213-10) | 6f5524a5...ecf04 | 已鎖 |
 | 2026-12-14 | 今日九條-11 · 九條為組，餘為噪音 | [DailyNine-20261214-11/](DailyNine-20261214-11/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/DailyNine-20261214-11) | bd31a194...85a83 | 已鎖 |
 
-> 初六打包入口 👉 [TTFOR-20261214-collection-08](https://github.com/taiiyang/audit-archive/releases/tag/TTFOR-20261214-collection-08)
+> 初六打包入口 👉 [TTFOR-20261214](https://github.com/taiiyang/audit-archive/releases/tag/TTFOR-20261214)
 
 ## 規則
 
