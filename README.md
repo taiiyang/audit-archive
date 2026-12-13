@@ -61,6 +61,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 | 2026-12-14 | 大江西派出-07 · 神炁灰塵通心息 | [TTFOR-20261214-collection-07/](TTFOR-20261214-collection-07/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/TTFOR-20261214-collection-07) | d023c79a...b6d9b | 已鎖 |
 | 2026-12-14 | 三五一室玄學咨詢業務架構公示級備忘錄-08 · 終端蘋果 入口谷歌 過路雲朵 結算以太坊 信任底比特幣 | [TTFOR-20261214-collection-08/](TTFOR-20261214-collection-08/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/TTFOR-20261214-collection-08) | b9850e29...0805b | 已鎖 |
 | 2026-12-13 | 以色列雙場集會-09 · 兩場對立集會被一句標題縫成一場，阿拉伯人參加政府從未發生 | [IL-DualRally-20261213/](IL-DualRally-20261213/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/IL-DualRally-20261213) | 9ac6bd70...a24c | 已鎖 |
+| 2026-12-13 | 只收不發-10 · 4 條真信號，其餘當噪音 | [只收不發-20261213-10/](只收不發-20261213-10/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/只收不發-20261213-10) | 6f5524a5...ecf04 | 已鎖 |
 
 > 包：TTFOR-20261214-冬月初六 · 已封版 · 3/3 已鎖 · -01 Friedman / -02 Meta / -03 GLM-5.3
 
