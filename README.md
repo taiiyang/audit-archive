@@ -10,6 +10,22 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 
 ## 目錄
 
+# audit-archive
+
+## 冬月初七 · 2026-12-15 · 置頂
+
+> 丙午冬月初七，實值廣州海珠，三五一室。
+> 本表置頂，初六表在下，不混。
+
+| 日期 | 主題 | 文件夾 | 終鏈 |
+| --- | --- | --- | --- |
+| 2026-12-15 | 待收 | 待建 | 待算 |
+
+> 置頂規則：新的一天開新表，舊表下沉，不在舊表下追加。
+> 冬月初七表只收冬月初七，初六的 11 份不動。
+
+---
+
 | 日期 | 主題 | 文件夾 | 載荷 | 終鏈 |
 | --- | --- | --- | --- | --- |
 | 2026-12-10 | 北上廣深真異動資訊 | [2026-12-10-beishang/](2026-12-10-beishang/) | 7229 | 856e9e11...ac8097a5 |
@@ -63,8 +79,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 | 2026-12-13 | 以色列雙場集會-09 · 兩場對立集會被一句標題縫成一場，阿拉伯人參加政府從未發生 | [IL-DualRally-20261213/](IL-DualRally-20261213/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/IL-DualRally-20261213) | 9ac6bd70...a24c | 已鎖 |
 | 2026-12-13 | 只收不發-10 · 4 條真信號，其餘當噪音 | [只收不發-20261213-10/](只收不發-20261213-10/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/只收不發-20261213-10) | 6f5524a5...ecf04 | 已鎖 |
 | 2026-12-14 | 今日九條-11 · 九條為組，餘為噪音 | [DailyNine-20261214-11/](DailyNine-20261214-11/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/DailyNine-20261214-11) | bd31a194...85a83 | 已鎖 |
-
-> 包：TTFOR-20261214-冬月初六 · 已封版 · 3/3 已鎖 · -01 Friedman / -02 Meta / -03 GLM-5.3
+初六打包入口 👉 [TTFOR-20261214-collection-08](https://github.com/taiiyang/audit-archive/releases/tag/TTFOR-20261214-collection-08)
 
 ## 規則
 
