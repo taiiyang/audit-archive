@@ -1,8 +1,8 @@
 # TWAI-1215-08
 
 **域標籤：** [TWAI-1215-08]
-**文件：** [1215-08_TWAI-Survival.txt](./1215-08_TWAI-Survival.txt)
-**文件：** [1215-08_TWAI-Survival.pdf](./1215-08_TWAI-Survival.pdf)
+**文件：** [1215-08-TW-AI-Final.txt](./1215-08-TW-AI-Final.txt)
+**文件：** [1215-08-TW-AI-Final.pdf](./1215-08-TW-AI-Final.pdf)
 **建檔：** 2026-12-15（北京）/ 定稿：1215-08
 - 載荷：6515 字節，僅上文全文，到「本件為實值鏈式複製定稿：只留可核句、可覆核算術、規則、待核、留痕、來源。刪除台賬、修辭鑑定過程不入定稿，另存備查，不銷項。」為止
 - 載荷 SHA-512：e77fadef50b8bda50b7708ed3fb5f1ef424f59367d27b20513bd8c26d29af41e1ad9b192bcd36979c0402902a39d6e88b7b136c76ec3180ce5870284ed1f1181
