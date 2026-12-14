@@ -22,6 +22,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 | 2026-12-15 | Dorsey-1215-03 · 與階躍確認 · ValueChain 定版 | [Dorsey-1215-03/](./Dorsey-1215-03/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/Dorsey-1215-03) | 5d49c534...b9c001a | 已鎖 |
 | 2026-12-15 | Dorsey-1215-04 · 公鑰、私鑰、SHA-512 · 定版 | [Dorsey-1215-04/](./Dorsey-1215-04/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/Dorsey-1215-04) | f983f9c9...a67a4a4 | 已鎖 |
 | 2026-12-15 | Dorsey-1215-05 · Meta 斷線事件評論 · 可公示說明 | [Dorsey-1215-05/](./Dorsey-1215-05/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/Dorsey-1215-05) | 3a218e89...b1d1a | 已鎖 |
+| 2026-12-14 | XLAYER-PQC-20261212 · OKX X Layer 測試網抗量子簽名 · hy 元寶審計 · 部分實證 | [XLAYER-PQC-20261212/](./XLAYER-PQC-20261212/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/XLAYER-PQC-20261212) | 86ee91d3...34863 | 已鎖 |
 
 > 置頂規則：新的一天開新表，舊表下沉，不在舊表下追加。
 > 冬月初七表只收冬月初七，初六的 11 份不動。
