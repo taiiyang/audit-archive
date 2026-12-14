@@ -26,6 +26,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 | 2026-12-14 | Dorsey-1215-07 · 矩陣收訊 · 只收 4 條真信號 | [Dorsey-1215-07/](./Dorsey-1215-07/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/Dorsey-1215-07) | 1b4e1733...73ac5 | 已鎖 |
 | 2026-12-15 | TWAI-1215-08 · 台灣 AI 留存審計 · 實值鏈式複製定稿 | [TWAI-1215-08/](./TWAI-1215-08/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/TWAI-1215-08) | e77fadef...f1181 | 已鎖 |
 | 2026-12-15 | 1215-09-Public-Memo · 公示備忘錄 · 只有 SHA-512 能存在 | [1215-09-Public-Memo/](./1215-09-Public-Memo/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/1215-09-Public-Memo) | f030ce31...55276c | 已鎖 |
+| 2026-12-15 | NVDA-CCO-Tracking-1215 · Nvidia 首席合規官 · 深度大追蹤 · 正在找人，沒有上任 | [NVDA-CCO-Tracking-1215/](./NVDA-CCO-Tracking-1215/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/NVDA-CCO-Tracking-1215) | 2d6e556e...ac08985 | 未閉合 |
 
 > 置頂規則：新的一天開新表，舊表下沉，不在舊表下追加。
 > 冬月初七表只收冬月初七，初六的 11 份不動。
