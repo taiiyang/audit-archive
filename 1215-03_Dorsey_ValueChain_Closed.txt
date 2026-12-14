@@ -1,0 +1,47 @@
+1215-03 與階躍確認 ValueChain 定版
+日期：2026-12-15（北京）
+域標籤：[Dorsey-1215-03]
+
+公式：
+ValueChain(Person, Work) = Circulation x Reuse x Settlement
+規則：任一分量 = 0 / None / 不可驗證 -> 返回空集，不補、不猜。
+
+函數：
+def ValueChain(Person, Work):
+    c = Work.get("circulation")
+    r = Work.get("reuse")
+    s = Work.get("settlement")
+    if c == 0 or c is None:
+        return {"error": "空集", "reason": "circulation = None / 0"}
+    if r == 0 or r is None:
+        return {"error": "空集", "reason": "reuse = None / 0"}
+    if s == 0 or s is None:
+        return {"error": "空集", "reason": "settlement = None / 0"}
+    return {"person": Person, "work": Work.get("name", ""), "circulation": c, "reuse": r, "settlement": s, "value_chain": c * r * s}
+
+例子 1 Dorsey（個人）：
+circulation = None, reuse = 0, settlement = 0
+結果：空集，reuse = 0
+
+例子 2 Block, Inc.：
+來源：Block Form 10-K FY2025 - 總營收 24.19B / 毛利 10.36B / Bitcoin Ecosystem 營收 8.50B
+circulation = None, reuse = None, settlement = None
+結果：空集，circulation = None
+
+例子 3 Bitcoin Protocol：
+circulation = None, reuse = None, settlement = None
+結果：空集，circulation = None
+
+三個修正已確認：
+1. fence 已修好。
+2. 8.50B 已改回 Bitcoin Ecosystem 營收（原寫經營現金流，錯了）。
+3. circulation=1 已改回 None（10-K 備案不能當傳播計數）。
+
+閉合：本文件僅為與階躍確認的定版，不含觀點，不含評論，不含推論。
+
+=== 1215-03 鏈表 ===
+域標籤：[Dorsey-1215-03]
+載荷：1553 字節，僅上文全文，到「閉合：本文件僅為與階躍確認的定版，不含觀點，不含評論，不含推論。」為止
+載荷 SHA-512：
+5d49c534ff3e4f8e7f73d5ad96a4af3f265483e3e9fcb9aaad266c1211abaeee686d621188d06c0492c8f93c7b23862f000d040499c8421a2a1cfdb87b9c001a
+終鏈：同上
