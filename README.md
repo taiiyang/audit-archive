@@ -29,6 +29,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 | 2026-12-15 | NVDA-CCO-Tracking-1215 · Nvidia 首席合規官 · 深度大追蹤 · 正在找人，沒有上任 | [NVDA-CCO-Tracking-1215/](./NVDA-CCO-Tracking-1215/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/NVDA-CCO-Tracking-1215) | 2d6e556e...ac08985 | 未閉合 |
 | 2026-12-15 | Dont-Touch-Claude-1215 · 為何不要碰 Claude · 中篇報告 · 不是封殺，是決策框架 | [Dont-Touch-Claude-1215/](./Dont-Touch-Claude-1215/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/Dont-Touch-Claude-1215) | 9c8a97ba...af9a9c | 未閉合 |
 | 2026-12-15 | Chen-Jining-Case-1215 · 陳吉寧落馬案調查報告 · 只寫可歸屬說法，不下定論 | [Chen-Jining-Case-1215/](./Chen-Jining-Case-1215/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/Chen-Jining-Case-1215) | 0e8b435e...60fed | 未閉合 |
+| 2026-12-15 | Daily-Brief-1215 · 12/15 資訊速覽 · 內亞/機械智慧/加密貨幣/藝術/崩毀/中華民國/以色列/中國/貴州興義/金融/矽谷 | [Daily-Brief-1215/](./Daily-Brief-1215/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/Daily-Brief-1215) | 810feedc...f564c6 | 未閉合 |
 
 > 置頂規則：新的一天開新表，舊表下沉，不在舊表下追加。
 > 冬月初七表只收冬月初七，初六的 11 份不動。
