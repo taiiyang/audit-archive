@@ -1,8 +1,8 @@
 # 1215-09-Public-Memo
 
 **域標籤：** [1215-09-Public-Memo]
-**文件：** [1215-09_Public-Memo.txt](./1215-09_Public-Memo.txt)
-**文件：** [1215-09_Public-Memo.pdf](./1215-09_Public-Memo.pdf)
+**文件：** [1215-09-Public-Memo.txt](./1215-09-Public-Memo.txt)
+**文件：** [1215-09-Public-Memo.pdf](./1215-09-Public-Memo.pdf)
 **建檔：** 2026-12-15（北京）/ 定稿：1215-09
 - 載荷：1380 字節，僅上文全文，到「收了，1215-09，不再動。」為止
 - 載荷 SHA-512：f030ce31a606338332dcf4454e2bcdbade3ffd1f0090363d6a84f098e1a6f4dd07ddf0119ef2f87f66e4c383ebf879e93d9093f99c66d5ec0a23d8b82155276c
