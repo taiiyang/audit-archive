@@ -24,6 +24,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 | 2026-12-16 | Daily-1216 · 12/16 今日速覽·1287字內 | [Daily-1216/](./Daily-1216/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/Daily-1216) | cd6cc1fd...fbfe06 | 已鎖 |
 | 2026-12-16 | Guangdong-Brief-Final · 廣東留學生友好度 · 局部友好 | [Guangdong-Brief-Final/](./Guangdong-Brief-Final/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/Guangdong-Brief-Final) | 247b9733...5436257 | 已鎖 |
 | 2026-12-16 | AA-Memo · Account Abstraction 備忘錄 | [AA-Memo/](./AA-Memo/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/AA-Memo) | 1f7920d5...52cd928c7 | 已鎖 |
+| 2026-12-16 | TTFOR-Print · 三五一室 TTFOR 打印記帳 | [TTFOR-Print/](./TTFOR-Print/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/TTFOR-Print) | ff9db2ce...28d149e | 已鎖 |
 
 > 置頂規則：新的一天開新表，舊表下沉，不在舊表下追加。
 > 冬月初八表只收冬月初八，初七的 14 份不動。
