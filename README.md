@@ -15,7 +15,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 
 | 日期 | 主題 | 文件夾 | 載荷 | 終鏈 | 狀態 |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-16 |  |  |  |  |  |
+| 2026-12-15 | Pharaoh-Chimei-Report-1215 · 埃及之王：法老 策展方幕後推進機構與展訊 實值鏈式審計 · 關鍵詞：法老是約 | [Pharaoh-Chimei-Report-1215/](./Pharaoh-Chimei-Report-1215/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/Pharaoh-Chimei-Report-1215) | 43ab2996...144 | 未閉合 |
 
 > 置頂規則：新的一天開新表，舊表下沉，不在舊表下追加。
 > 冬月初八表只收冬月初八，初七的 14 份不動。
