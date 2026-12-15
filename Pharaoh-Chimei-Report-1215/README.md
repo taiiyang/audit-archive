@@ -1,8 +1,8 @@
 # Pharaoh-Chimei-Report-1215
 
 **域標籤：** [Pharaoh-Chimei-Report-1215]
-**文件：** [Pharaoh-Chimei-Report-1215.txt](./Pharaoh-Chimei-Report-1215.txt)
-**文件：** [Pharaoh-Chimei-Report-1215.pdf](./Pharaoh-Chimei-Report-1215.pdf)
+**文件：** [pharaoh-chimei-report.txt](./pharaoh-chimei-report.txt)
+**文件：** [pharaoh-chimei-report.pdf](./pharaoh-chimei-report.pdf)
 **建檔：** 2026-12-15（北京）/ 定稿：Pharaoh-Chimei-Report-1215
 - 載荷：26415 字節，整檔，四部分合計約 10000 字
 - 載荷 SHA-512：43ab2996bbfb76482ed0efe5107a7159c6d64f13f299905f72a73dcccf6c489390e66fddfe388aa045e28817f91f586091aea20d22e910fa6ab4409cee66f144
