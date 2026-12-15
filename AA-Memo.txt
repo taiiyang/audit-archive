@@ -1,0 +1,53 @@
+Account Abstraction 備忘錄 · 2026-12-16
+抓取日期：2026-12-16
+規則：不編數據、不編文號、不編雜湊；抓不到寫未檢出；未算寫未算。
+
+1. 一句話評論
+Vitalik 在 2026-12-09 Bitcoin Takeover S17 E57 說：Ethereum 已經為 Account Abstraction 奮鬥了約 12 年，終於在明年幾個分叉中的第一個拿到 proper account abstraction。這句是方向對，不是發貨通知。它還沒上主網，EIP-8141 還是 Draft。
+
+2. 他到底在說什麼
+現況：Ethereum 有兩種帳戶，EOA 只能用 ECDSA 硬編碼，Smart contract wallet 像 Safe，是合約幫你管錢。
+他要的：Base-level 帳戶的驗證邏輯可以自己定，什麼樣的 key 能控制帳戶，可以換。
+他拿 Bitcoin 對比：Bitcoin 上 single-sig 和 multisig，協議層面只是 script 不同、byte 數不同，Ethereum 一開始沒有這種彈性。
+翻譯：以後你的帳戶不再等於一把私鑰，帳戶本身就是一段規則。
+
+3. 三代，不要混成一代
+ERC-4337：已上線，Final。不改共識，用 EntryPoint + Bundler + Paymaster，讓智能帳戶跑起來。
+EIP-7702：已上線，Final，Pectra 2025-05-07。讓你現有的 EOA 指向合約代碼，地址不變，就能批處理、別人代付 gas、開子密鑰。
+EIP-8141 Frame Transactions：Draft，2026-01-29 創建。原生 AA，交易拆成 Frame，驗證、付費、執行分開，帳戶自己決定怎麼驗證。
+關鍵糾錯：有 AA 不等於有原生 AA。4337 和 7702 是已經能用，8141 是還在等分叉。7702 有個大坑：舊私鑰還在，還能繞過你設的規則。它只是借用合約代碼，不是把舊鑰匙廢掉。真正的原生 AA 要能關掉舊鑰匙。
+
+4. 時間線，別被 next year 騙了
+Glamsterdam：主網目標 2027-01-26 14:40 UTC，不含 EIP-8141。主菜是 ePBS + Block-level access lists。Glamsterdam 到了，不等於 AA 到了。
+Hegotá：ethereum.org 說在規劃中，主網預期 Q2 2027，日期未確認。EF 12-08 說進入 war mode，希望 Hegotá 在 Q1 2027 上主網，給執行層完整的後量子保護。
+12-03 ACDE #250：FOCIL（EIP-7805）的作者撤回，六個執行客戶端都同意拿掉，為了加速量子安全，讓 8141 成為小分叉的核心，目標 3-4 月。
+所以 Vitalik 說的 first of several forks 最可能指 Hegotá，不是 Glamsterdam。
+
+5. 為什麼這次是真的急？不是為了好用，是為了量子
+12-14 hegota-devnet-0 上線，第一個同時在執行層 + 共識層驗證抗量子的測試網，4,200 驗證者，134,400 ETH 質押。
+它測三件事：用 leanSPHINCS 這種基於哈希的簽名做交易驗證、普通 EOA 怎麼從 ECDSA 遷走、驗證者和 builder 怎麼預註冊抗量子密鑰。
+遷移機制選了 EIP-7851，取代舊的 EIP-8298，讓帳戶可以永久關掉舊 ECDSA 簽名權。
+AA 在這裡的作用：讓每個帳戶自己換簽名方案，不用等全網一起換鑰匙。這才是 EF 願意為它砍掉 FOCIL 的原因。
+
+6. 風險，3 個必須寫進備忘錄
+a. 7702 釣魚，已經出過事：7702 授權就是把整個帳戶的邏輯交給一個合約，簽一次，合約就能動你帳戶裡所有資產。2026-10-29 Binance 熱錢包被清空，工具就是 7702，但目前沒有證據說是 7702 本身有 bug，而是簽名側出問題。早期 7702 授權裡，63% 指向被分類為惡意的合約，Wintermute 報告說 97% 早期授權指向同一個 sweeper 合約複製品。
+b. 8141 還在 Draft，還有 replay bug：12-15 開發者更新了 8141 的 replay flaw 修復：Frame 交易可以部署自己的 sender 帳戶再自毀，把 nonce 重置為 0，別人就能重放同一筆交易，每次都向 fee sponsor 收費。這還只在測試網，主網沒影響，但說明 8141 還沒到能鎖定的程度。
+c. 量子簽名很貴：8141 用的 leanSPHINCS 簽名約 7,740 字節，是 ECDSA 65 字節的約 119 倍。ERC-4337 的量子智能帳戶原型裡，一筆轉帳 gas 約是 ECDSA 智能帳戶的 3.6 倍。AA 讓你能換簽名，但換了之後，貴 + 大，這是用戶真正會感覺到的成本。
+
+7. 我的判斷
+短期（2027 Q1-Q2）：別等 8141。能用的 AA 是 4337 + 7702，7702 只用可信錢包、只簽可信合約，不認識的授權一律不簽。
+中期（Hegotá）：8141 如果上線，真正的變化不是錢包更好用，是帳戶可以自己換簽名、關舊鑰匙。這才是 Vitalik 說的 proper AA。
+長期：AA + 後量子 + 可選可逆轉帳（Vitalik 12-13 提的 2 天可取消設計），三件事會合在一起，錢包會從一把鑰匙變成一套規則。
+NEAR 已經有這個？有道理，NEAR 這類鏈天生帳戶就是可編程的，Ethereum 是在補課，補了 12 年。
+
+一句話收：Account Abstraction 不是一個新功能，是 Ethereum 把帳戶從鑰匙改成規則的 12 年補課，2027 年 Hegotá 才是第一次真正考試，Glamsterdam 只是熱身。
+
+本備忘錄不是投資建議，也不是錢包或安全意見。
+
+---
+錨定：
+檔案：AA-Memo.txt
+字節（僅正文，不含錨定）：4996
+SHA-512 第 1 遍：fee62067cdec08da7822cdb7f40a6b03736be09852884c777850422ae84c6d1b0ae3320cc868baa4153e63f27f7856f9aac5eb090e038f5e683321570a0a259f
+SHA-512 終鏈：90fd2247179ac8107fbe64e02b8d359035ce8f35046c44217f7236c4cb7de4abb53a08b610490ad78653c32d54668facdfe32caffaa959882004613e7be5ed36（方式 A）
+驗證：shasum -a 512 AA-Memo.txt
