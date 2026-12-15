@@ -20,6 +20,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 | 2026-12-15 | Asia-IPO-Stable-Industry-1215 · AI估值過高迫使市場轉向 亞洲2027年IPO聚焦穩健產業 審計鑑定 · 關鍵詞：穩健不是標籤，是實值 | [Asia-IPO-Stable-Industry-1215/](./Asia-IPO-Stable-Industry-1215/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/Asia-IPO-Stable-Industry-1215) | a0e3779c...fc14 | 未閉合 |
 | 2026-12-15 | Japan-Aegis-Budget-1215 · 日本受預算壓力影響將延後汰換4艘舊神盾艦 預算審計鑑定 · 關鍵詞：預算不是口號，是數字 | [Japan-Aegis-Budget-1215/](./Japan-Aegis-Budget-1215/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/Japan-Aegis-Budget-1215) | 88e4be80...187d75 | 未閉合 |
 | 2026-12-15 | Matrix-4-Signals-1215 · 矩陣收訊 真信號 4 條 只收不發 躺著守 · 關鍵詞：只收真信號 | [Matrix-4-Signals-1215/](./Matrix-4-Signals-1215/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/Matrix-4-Signals-1215) | 9fff6837...de0b5 | 未閉合 |
+| 2026-12-15 | ATFSG-Crypto-v2 · ATFSG 2026 年報 × 加密貨幣映射 · 第二遍訂正版 | [ATFSG-Crypto-v2/](./ATFSG-Crypto-v2/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/ATFSG-Crypto-v2) | 6e94a0e7...284704 | 已鎖 |
 
 > 置頂規則：新的一天開新表，舊表下沉，不在舊表下追加。
 > 冬月初八表只收冬月初八，初七的 14 份不動。
