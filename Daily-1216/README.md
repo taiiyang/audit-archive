@@ -1,0 +1,14 @@
+# Daily-1216
+
+**域標籤：** [Daily-1216]
+**文件：** [Daily-1216.txt](./Daily-1216.txt)
+**文件：** [Daily-1216.pdf](./Daily-1216.pdf)
+**建檔：** 2026-12-16（北京）/ 定稿：Daily-1216
+- 載荷：12/16 今日速覽·1287字內，12 組各 9 條
+- TXT 載荷：3674 字節
+- TXT SHA-512 第 1 遍：cd6cc1fd128aa94f2f147ecb3366358397ddfaabb5cac895cec0456d653c2a8f8fe3baa56f0e09e6c6078ab7308d55a193618fb0776b333161a0684773fbfe06
+- TXT 終鏈：6aff6c50ee4a798b52c032ec06bb62d9869254e698cd4b97c2d5f4f27bb09e6faecd312a96cad7ece347aa5970d0c47a2a4fbcbef2ec4867819d383e5e48580b（方式 A）
+- PDF 載荷：5222097 字節
+- PDF SHA-512 第 1 遍：9af339dc214d4755085945cba64ff1021f2cc7deeaa45e45890cb7225dd6ae6446fdc49f149166bb66449681c1c5e90628c4e5490922c9655b06ec862a857594
+- PDF 終鏈：f46d519927ab9e18ca657fc46d90b53bc52e9b9443b8879a158ec332cec0aff6304aedf128044ece432a6b7c50e3015759bd02e5f968da73f79882fd57a99c1b（方式 A）
+- 聲明：本速覽不是投資建議。
