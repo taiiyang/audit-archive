@@ -17,6 +17,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-16 | FIPS-180-4-SHA512-ZH · NIST 安全雜湊標準 SHA-512 擇要 | [FIPS-180-4-SHA512-ZH/](./FIPS-180-4-SHA512-ZH/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/FIPS-180-4-SHA512-ZH) | 819e71c7...49c5df0d5 | 已鎖 |
 | 2026-12-16 | BTC-Consortium-PQ-Audit · 九機構後量子聲明 · 實值鏈式審計 | [BTC-Consortium-PQ-Audit/](./BTC-Consortium-PQ-Audit/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/BTC-Consortium-PQ-Audit) | 3dde0014...97661e7b2a | 已鎖 |
+| 2026-12-16 | Spell125-Declaration · 亡者之書 Spell 125 稱心 · Budge 版 Ani 紙莎草 | [Spell125-Declaration/](./Spell125-Declaration/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/Spell125-Declaration) | e3a9f947...3001258a98 | 已鎖 |
 
 > 置頂規則：新的一天開新表，舊表下沉，不在舊表下追加。
 > 冬月初九表只收冬月初九，初八的 4 份不動。
