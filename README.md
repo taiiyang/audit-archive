@@ -21,6 +21,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 | 2026-12-16 | KMT_MEMO · 國民黨黨產凍結案備忘錄 | [KMT_MEMO/](./KMT_MEMO/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/KMT_MEMO) | 2ce04287...2203 | 已鎖 |
 | 2026-12-16 | audit-draft-lilin-wushuo-20261216 · 李林傳言 · 審計鑑定草稿 · 兩道檢均斷鏈 | [audit-draft-lilin-wushuo-20261216/](./audit-draft-lilin-wushuo-20261216/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/audit-draft-lilin-wushuo-20261216) | 7897248e...0c1bf06 | 草稿未閉合 |
 | 2026-12-16 | twin-city-forum-20261216-fact-digest · 雙城論壇 · 4 篇報導事實摘編 · 只認痕不認嘴 | [twin-city-forum-20261216-fact-digest/](./twin-city-forum-20261216-fact-digest/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/twin-city-forum-20261216-fact-digest) | d9771942...e6aed91ed | 草稿未閉合 |
+| 2026-12-17 | daily-matrix-20261217 · 矩陣九條 · 只收痕無痕標未核 | [daily-matrix-20261217/](./daily-matrix-20261217/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/daily-matrix-20261217) | cdca9c56...d2d2f4d4 | 草稿未閉合 |
 
 > 置頂規則：新的一天開新表，舊表下沉，不在舊表下追加。
 > 冬月初九表只收冬月初九，初八的 4 份不動。
