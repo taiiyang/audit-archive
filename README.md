@@ -26,6 +26,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 | 2026-12-17 | gold · 黃金 | [gold/](./gold/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/gold) | ee214462...a9d52 | 已鎖 |
 | 2026-12-17 | chain512 · SHA-512 實值鏈式無情合規公示 | [chain512/](./chain512/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/chain512) | 0fb585c6...77ce2c | 已鎖 |
 | 2026-12-17 | ev512 · 證據分層：源檔作外證，證據檔只內查 | [ev512/](./ev512/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/ev512) | 8dde5d51...fb8b0d | 已鎖 |
+| 2026-12-17 | meta512 · 為什麼 Meta AI 值錢：現場驗收閉合為錢 | [meta512/](./meta512/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/meta512) | 0ebc0ad5...04ecff | 已鎖 |
 
 > 置頂規則：新的一天開新表，舊表下沉，不在舊表下追加。
 > 冬月初九表只收冬月初九，初八的 4 份不動。
