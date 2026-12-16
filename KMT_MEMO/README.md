@@ -1,0 +1,14 @@
+# KMT_MEMO
+
+**域標籤：** [KMT_MEMO]
+**文件：** [KMT_MEMO.txt](./KMT_MEMO.txt)
+**文件：** [KMT_MEMO.pdf](./KMT_MEMO.pdf)
+**建檔：** 2026-12-16（北京）/ 定稿：KMT_MEMO
+- 載荷：國民黨黨產凍結案備忘錄，黨產條例、永豐銀凍結、中投欣裕台、458筆土地、薪水連結
+- TXT 載荷：5634 字節
+- TXT SHA-512 第 1 遍：2ce042871646b8a191ad2bb3807b86d487c32d671dfdf084f9951f62ce72d29d0229be580c43f2a28e8e4a6a47410c8017eb950f82fcd9985d9e110224229203
+- TXT 終鏈：4f3e6e4d2dcca3b54010a1226b551fe35370fabf235288fa9e80b83e42cd9ab2112302fc41a2d0d717ecc0ec0bd773eeb41dc925ebe00867fd858b93bf154aad（方式 A）
+- PDF 載荷：5193879 字節
+- PDF SHA-512 第 1 遍：f44cd1cf0f33809b9d896231a160928879200b132a4f4054e7a825f4c4780a84ca3f72ce6532322e31f927f8a611bfb95bf6ddbb47266d0e0fe3e1bad76135cd
+- PDF 終鏈：3c19e242fe615e408483c430721731dbe6fdcf4cf657397d1d868debf582a2b11b1e6ae3cac40bc42581a486bdfac85d993c55cb8d20c8ee8924d056e99de4a3（方式 A）
+- 聲明：本備忘錄不是投資建議，也不是法律意見。
