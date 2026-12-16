@@ -1,0 +1,97 @@
+BTC-Consortium-PQ-Audit
+Bitcoin Security Consortium Post-Quantum Statement
+Chain Audit Report
+
+建檔：2026-12-16（北京）
+域標籤：[BTC-Consortium-PQ-Audit]
+
+一、聲明本體
+
+主體：Bitcoin Security Consortium
+發布：2026-12-07 15:08 UTC
+平台：X @BTCconsortium
+原文：https://x.com/BTCconsortium/status/2129956288943505855
+性質：支持聲明，不是升級決定，不是激活，不選方案。
+
+原文：
+Bitcoin Security Consortium members support the plan of Bitcoin developers who committed on December 3rd to prioritize availability of post-quantum signatures in Bitcoin.
+Consortium members will help fund, review, and test these proposals, while respecting the independence of Bitcoin contributors and the open development process.
+Members will prepare their internal systems and work with vendors to ensure compatibility, and will commit engineering and cryptography resources toward an expeditious ecosystem-wide rollout of any changes that achieve consensus.
+
+二、它支持的對象
+
+對象：九開發者聯合聲明，2026-12-03
+來源：https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166
+內容：把比特幣後量子簽名可用性列為最高優先，2027 年 1 月底前拿出草案。
+草案三件：一個後量子簽名方案、在 Bitcoin Script 裡怎麼用、至少一種新輸出類型。
+
+九開發者：
+1. Antoine Poinsot
+2. Cory Fields
+3. Greg Sanders
+4. Jonas Nick
+5. Matt Corallo
+6. Michael Ford
+7. Murch
+8. Pieter Wuille
+9. Tim Ruffing
+
+三、九家機構簽名
+
+九家機構，2026 年 7 月創始成員：
+1. Anchorage Digital
+2. ARK Invest
+3. BlackRock
+4. Block
+5. Blockstream
+6. Coinbase
+7. Fidelity Digital Assets
+8. Galaxy
+9. Strategy
+
+四、實值鏈式審計鑑定
+
+實值定義：本報告只認可三種實值，不認通告層空轉。
+1. 資金實值：2026 年 7 月成立時承諾，3 年合計 1500 萬美元，支持比特幣安全研究。2026-12-07 這份聲明未披露新金額，不把舊錢當新錢。
+2. 人力實值：承諾出工程與密碼學人力，審查與測試提案。未披露人數與工時，鑑定為承諾層，未落地不計入已交付。
+3. 系統實值：承諾準備內部系統，與供應商對齊兼容。未披露已完成系統清單，鑑定為準備層，未完成不計入已完成。
+
+鏈式審計：
+鏈 1：2026-07 成立 + 1500 萬美元承諾 → 實值成立，金額可查，時間可查。
+鏈 2：2026-12-03 九開發者承諾草案 → 實值成立，草案截止 2027 年 1 月底，尚未交付。
+鏈 3：2026-12-07 九機構支持聲明 → 實值成立，僅為支持，不構成決議。
+鏈 4：方案選擇 → 未成立。未選 SHRINCS，未選 P-521，未選激活時間。
+鏈 5：凍結現有 BTC → 未成立。聲明未背書凍結，不可引申為凍結。
+
+鑑定結論：
+本聲明真，簽名真，九家真。
+支持真，決議假。
+承諾真，交付未到。
+把支持當決議，把承諾當交付，即為假。
+本報告不預測價格，不喊單，不構成投資建議。
+
+五、來源鏈
+
+1. X 原文：https://x.com/BTCconsortium/status/2129956288943505855
+2. 開發者聲明：https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166
+3. Decrypt：https://decrypt.co/359073/blackrock-coinbase-and-galaxy-throw-weight-behind-bitcoin-quantum-defense-plan
+4. The Block：https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113
+
+六、驗收口徑
+
+驗收只看三句：
+1. 九家名字對不對？
+2. 日期是 2026-12-07，不是 2026-12-03？
+3. 有沒有把支持寫成決議？
+三句全對，才閉合。一句不對，不予驗收。
+
+---
+雙檢 SHA-512 結尾聲明
+檔案：BTC-Consortium-PQ-Audit.txt
+方法：SHA-512(SHA-512(上方正文，不含本聲明))
+正文長度：3747 位元組
+第一遍 SHA-512：
+b0ba068e6115adf98f706118a60e7f922b93d4eb16c4669d4255dce901426a63dd9f34d04cbc3c704d52858d6fe7ff59611f60626a98c97d59e5ab9d0fd36fc2
+第二遍 SHA-512 (最終鎖)：
+033c701edbda11c3221df860b19f064a77c134ebe9779bc8ac2a06a6c645d07f42df9a5fe91c1ab9cc33f3a06a556b235d1c600dc2d0618d9ded7bc171ee20a9
+聲明：第一遍與第二遍分開獨立計算，兩次結果一致才閉合。驗證時先移除本聲明，再對正文重算。對不上即視為改動，不予驗收。
