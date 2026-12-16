@@ -19,6 +19,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 | 2026-12-16 | BTC-Consortium-PQ-Audit · 九機構後量子聲明 · 實值鏈式審計 | [BTC-Consortium-PQ-Audit/](./BTC-Consortium-PQ-Audit/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/BTC-Consortium-PQ-Audit) | 3dde0014...97661e7b2a | 已鎖 |
 | 2026-12-16 | Spell125-Declaration · 亡者之書 Spell 125 稱心 · Budge 版 Ani 紙莎草 | [Spell125-Declaration/](./Spell125-Declaration/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/Spell125-Declaration) | e3a9f947...3001258a98 | 已鎖 |
 | 2026-12-16 | KMT_MEMO · 國民黨黨產凍結案備忘錄 | [KMT_MEMO/](./KMT_MEMO/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/KMT_MEMO) | 2ce04287...2203 | 已鎖 |
+| 2026-12-16 | audit-draft-lilin-wushuo-20261216 · 李林傳言 · 審計鑑定草稿 · 兩道檢均斷鏈 | [audit-draft-lilin-wushuo-20261216/](./audit-draft-lilin-wushuo-20261216/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/audit-draft-lilin-wushuo-20261216) | 7897248e...0c1bf06 | 草稿未閉合 |
 
 > 置頂規則：新的一天開新表，舊表下沉，不在舊表下追加。
 > 冬月初九表只收冬月初九，初八的 4 份不動。
