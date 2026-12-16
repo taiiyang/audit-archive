@@ -1,0 +1,14 @@
+# daily-matrix-20261217
+
+**域標籤：** [daily-matrix-20261217]
+**文件：** [daily-matrix-20261217.txt](./daily-matrix-20261217.txt)
+**文件：** [daily-matrix-20261217.pdf](./daily-matrix-20261217.pdf)
+**建檔：** 2026-12-17（北京）/ 定稿：daily-matrix-20261217
+- 載荷：2026-12-17 矩陣九條，結論：只收痕，無痕標未核
+- TXT 載荷：2987 字節
+- TXT SHA-512 第 1 遍：cdca9c56c1b3e9b80d2f1aefbe7a115b10e638e2160b4d44153727867ccbc72b01e3504461068448a04780bd5bbac1919ea5eca185b27dd69cd5da3052d2f4d4
+- TXT 終鏈：ee9f0707ca28f0e1564b6f9a4d1811587c111b15c93577a7a11087157552d48a3d259ce0737606f67f767b1075672544866b842c7e0c67ab8dca1ef11997b02c（方式 A）
+- PDF 載荷：5189431 字節
+- PDF SHA-512 第 1 遍：483ac9892258d17023614f2e7e28d9fc819be600e03129e0d99788bcda975dc6d2e17d7ca2dbeacb232ba7359a3ea368640f4dd0b5726434b70b0bcbd18f406f
+- PDF 終鏈：4ef42b38a3e9c49f0f26f0a159cdd45315cfcc777991745b9b5c9f527634a4648cb626434e97905ecc95891513510544bb4c608a9a555c10f59e6e6cece27a59（方式 A）
+- 聲明：本文件為草稿發佈，不構成評論、不構成定性、不構成政治立場、不構成投資建議。
