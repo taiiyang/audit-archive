@@ -23,6 +23,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 | 2026-12-16 | twin-city-forum-20261216-fact-digest · 雙城論壇 · 4 篇報導事實摘編 · 只認痕不認嘴 | [twin-city-forum-20261216-fact-digest/](./twin-city-forum-20261216-fact-digest/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/twin-city-forum-20261216-fact-digest) | d9771942...e6aed91ed | 草稿未閉合 |
 | 2026-12-17 | daily-matrix-20261217 · 矩陣九條 · 只收痕無痕標未核 | [daily-matrix-20261217/](./daily-matrix-20261217/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/daily-matrix-20261217) | cdca9c56...d2d2f4d4 | 草稿未閉合 |
 | 2026-12-17 | true-signal-20261217 · 今日矩陣收訊 · 只收4條真信號 | [true-signal-20261217/](./true-signal-20261217/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/true-signal-20261217) | 38025c1b...13a69d04 | 草稿未閉合 |
+| 2026-12-17 | gold · 黃金 | [gold/](./gold/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/gold) | ee214462...a9d52 | 已鎖 |
 
 > 置頂規則：新的一天開新表，舊表下沉，不在舊表下追加。
 > 冬月初九表只收冬月初九，初八的 4 份不動。
