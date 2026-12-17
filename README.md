@@ -18,6 +18,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 | 2026-12-17 | wellness-now · 是時候養生了：養生是急救的合規鐘聲 | [wellness-now/](./wellness-now/) | [Gist](https://gist.githubusercontent.com/taiiyang/acdcebf29a862ec4de17667ad727c68b/raw/29a8cbe0513471246a7184877a8edd9f0e1e2624/wellness-now.txt) | 131594c0...67bbcc | 已鎖 |
 | 2026-12-17 | pq-eth · 以太坊抗量子遷移 · 原地換鎖，不換門牌 | [pq-eth/](./pq-eth/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/pq-eth) | 5e6355d4...d6bcfcc | 已鎖 |
 | 2026-12-17 | ds15b_rpt_hash 報告雙檢SHA-512存證 txt與pdf | [ds15b_rpt_hash](./ds15b_rpt_hash/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/ds15b_rpt_hash) | `844d0439...503120` | 已鎖 |
+| 2026-12-17 | true_signal_20261217_a 眞信號 txt與pdf | [true_signal_20261217_a](true_signal_20261217_a/) |
 
 > 置頂規則：新的一天開新表，舊表下沉，不在舊表下追加。
 > 冬月初十表只收冬月初十，初九的 6 份不動。
@@ -152,4 +153,3 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 - 鏈：第一鏈 = 段 0 雙哈希，後續鏈 = SHA-512(前鏈 + 本段雙哈希)
 - Merkle 填充：七葉補一葉，不複製末葉
 - 雙簽：ML-DSA-65 + SLH-DSA-128s，簽名對象 = 載荷雙哈希 + Merkle 根 + 終鏈
-| true_signal_20261217_a | true_signal_20261217_a/ | 眞信號 |
