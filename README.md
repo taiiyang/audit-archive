@@ -15,7 +15,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 
 | 日期 | 主題 | 文件夾 | 載荷 | SHA-512 第 1 遍 | 狀態 |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-18 | 待建檔 | 待定 | 待定 | 待算 | 未開 |
+| 2026-12-17 | wellness-now · 是時候養生了：養生是急救的合規鐘聲 | [wellness-now/](./wellness-now/) | [Gist](https://gist.githubusercontent.com/taiiyang/acdcebf29a862ec4de17667ad727c68b/raw/29a8cbe0513471246a7184877a8edd9f0e1e2624/wellness-now.txt) | 131594c0...67bbcc | 已鎖 |
 
 > 置頂規則：新的一天開新表，舊表下沉，不在舊表下追加。
 > 冬月初十表只收冬月初十，初九的 6 份不動。
