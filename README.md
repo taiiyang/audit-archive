@@ -21,6 +21,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 | 2026-12-17 | true_signal_20261217_a 眞信號 txt與pdf | [true_signal_20261217_a/](./true_signal_20261217_a/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/true_signal_20261217_a) | `352e6e0a...8cea4c` | 已鎖 |
 | 2026-12-18 | info_20261218_a 20261218資訊 txt與pdf | [info_20261218_a/](./info_20261218_a/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/info_20261218_a) | `08b2805b...abc602` | 已鎖 |
 | 2026-12-18 | lai_ndU_20261217_a 賴清德國防大學演講事件檢索收入 txt與pdf | [lai_ndU_20261217_a/](./lai_ndU_20261217_a/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/lai_ndU_20261217_a) | `82794376...a8db33` | 已鎖 |
+| 2026-12-18 | block_aml_20261217_a Block中立資料與去評論合規行為列出 txt與pdf |
 
 > 置頂規則：新的一天開新表，舊表下沉，不在舊表下追加。
 > 冬月初十表只收冬月初十，初九的 6 份不動。
