@@ -19,6 +19,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 | 2026-12-17 | pq-eth · 以太坊抗量子遷移 · 原地換鎖，不換門牌 | [pq-eth/](./pq-eth/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/pq-eth) | 5e6355d4...d6bcfcc | 已鎖 |
 | 2026-12-17 | ds15b_rpt_hash 報告雙檢SHA-512存證 txt與pdf | [ds15b_rpt_hash](./ds15b_rpt_hash/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/ds15b_rpt_hash) | `844d0439...503120` | 已鎖 |
 | 2026-12-17 | true_signal_20261217_a 眞信號 txt與pdf | [true_signal_20261217_a/](./true_signal_20261217_a/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/true_signal_20261217_a) | `352e6e0a...8cea4c` | 已鎖 |
+| 2026-12-18 | info_20261218_a 20261218資訊 txt與pdf | [info_20261218_a/](./info_20261218_a/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/info_20261218_a) | `08b2805b...abc602` | 已鎖 |
 
 > 置頂規則：新的一天開新表，舊表下沉，不在舊表下追加。
 > 冬月初十表只收冬月初十，初九的 6 份不動。
@@ -143,7 +144,6 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 | 2026-12-13 | 以色列雙場集會-09 · 兩場對立集會被一句標題縫成一場，阿拉伯人參加政府從未發生 | [IL-DualRally-20261213/](IL-DualRally-20261213/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/IL-DualRally-20261213) | 9ac6bd70...a24c | 已鎖 |
 | 2026-12-13 | 只收不發-10 · 4 條真信號，其餘當噪音 | [只收不發-20261213-10/](只收不發-20261213-10/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/只收不發-20261213-10) | 6f5524a5...ecf04 | 已鎖 |
 | 2026-12-14 | 今日九條-11 · 九條為組，餘為噪音 | [DailyNine-20261214-11/](DailyNine-20261214-11/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/DailyNine-20261214-11) | bd31a194...85a83 | 已鎖 |
-| 2026-12-18 | info_20261218_a 20261218資訊 txt與pdf | [info_20261218_a/](./info_20261218_a/) | [Release](https://github.com/taiiyang/audit-archive/releases/tag/info_20261218_a) | `08b2805b...abc602` | 已鎖 |
 
 > 初六打包入口 👉 [TTFOR-20261214](https://github.com/taiiyang/audit-archive/releases/tag/TTFOR-20261214)
 
