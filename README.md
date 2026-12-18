@@ -10,7 +10,12 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 
 # audit-archive
 
-> 丙午冬月十一，實值廣州海珠，三五一室。本表置頂，初十表在下，不混。
+> 丙午冬月十二，實值廣州海珠，三五一室。本表置頂，冬月十一表在下，不混。
+
+| 日期 | 主題 | 文件夾 | 載荷 | SHA-512 第 1 遍 | 狀態 |
+| --- | --- | --- | --- | --- | --- |
+
+> 丙午冬月十一，實值廣州海珠，三五一室。冬月十二表在上，初十表在下，不混。
 
 | 日期 | 主題 | 文件夾 | 載荷 | SHA-512 第 1 遍 | 狀態 |
 | --- | --- | --- | --- | --- | --- |
@@ -22,6 +27,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 | 2026-12-19 | 三民主義辯證 | [three-principles-pien-cheng/](three-principles-pien-cheng/) | [release](https://github.com/taiiyang/audit-archive/releases/tag/three-principles-v1) | 第一遍5c2537dfa8c99ac03a4445b55b64c17e98e7b601827695203d038cdd8aea4c56309c9c95457ff4b07d06c587013758e419463274d03409f9836d041963e23c06<br>第二遍e09a2277c9759d104a0379ca3b4bad87c87e223b5e2c7b05a763266cff37936ee32b64aea40401643647ed383e24da344180ac082e8214353a7919ec15c28dd2 | 已發佈 |
 | 2026-12-19 | 今日收訊 | [shouxun-20261219/](shouxun-20261219/) | [release](https://github.com/taiiyang/audit-archive/releases/tag/shouxun-20261219) | 第一遍749cbeab4cdd9708462fe7106702b69e263a1192cdc652115c3d0917039e64cb15fee41d3cb50960a73948496bf6f8ff0920de02c998d5304b286adae5b6b491<br>第三遍44aa5a417e1e98855c2ce9853f2a88cde69b055778eb32b93881cfcb2c1c543fc267714704593b7d2f5eb3c707ac772a0967139f9f4d3aa3ea39403928903469 | 已發佈 |
 | 2026-12-19 | 臺日深度綁定備忘錄 | [taiwan-japan-bond-memo-20261219/](taiwan-japan-bond-memo-20261219/) | [release](https://github.com/taiiyang/audit-archive/releases/tag/taiwan-japan-bond-memo-20261219) | 第一遍90ae954e2faf179117b39800453691b6ee921d37ca27aa5b8957f4664a0e0bbd50a3a703d5bb21295a54c4b29a161832efa697c0726ea58ff971cfd6883cda1e<br>第三遍222cc9fcd49f7109f838d7fe2cbce38add4f03e1ec5b1a59e089a0c2fa17298e3804cd48c33f569cf6c934109e44839a6dd75510baa3595371ec652376ac8268 | 已發佈 |
+| 2026-12-19 | TTFOR今日內容精選 64頁pdf與5頁列印檔 | [ttfor-20261219/](ttfor-20261219/) | [release](https://github.com/taiiyang/audit-archive/releases/tag/ttfor-20261219) | 62daa8497fdeb5c942a571c01008ecfee9896761343b7737106faaefbc1de68aa7c09d0df988326ca9727beacc99b164b6224be1f6041b4f1b1bf3922a2a6fa7 | 已發佈 |
 
 > 丙午冬月初十，實值廣州海珠，三五一室。
 > 本表置頂，初九表在下，不混。
