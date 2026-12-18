@@ -15,7 +15,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 | 日期 | 主題 | 文件夾 | 載荷 | SHA-512 第 1 遍 | 狀態 |
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-19 | G20宣言關於機械智慧管制的實值鏈式深入延伸驗收閉合 | [g20ai/](g20ai/) | [release](https://github.com/taiiyang/audit-archive/releases/tag/v2026-12-19-g20ai-3912) | 第一遍16072f635e253080674826ca8b2494a31112991d4085d0e51c9643ba4522dbc513df4a16163beb9bd48b31a373b38dc2f34b15a081d45648d0cb19c2a98d7eb4<br>第二遍e60cb2dcdc0bbb4601dd109bc842ec0e9b4dcfabc94ff6089a0166fa0276594bad55251d1ddebca97c0dba78c0b0cba5007f680901ada60cce8817c920181160 | 已發佈 |
-| 2026-12-18 | 上海八部門人工智能消費行動方案算力券與Token券實值評估 | [sh-ai-token-audit/](sh-ai-token-audit/) | [release](https://github.com/taiiyang/audit-archive/releases/tag/sh-ai-token-audit-20261218) |
+| 2026-12-18 | 上海八部門人工智能消費行動方案算力券與Token券實值評估 | [sh-ai-token-audit/](sh-ai-token-audit/) | [release](https://github.com/taiiyang/audit-archive/releases/tag/sh-ai-token-audit-20261218) | 第一遍4b6c87f9c2c8195a5c4658a13f28ffaec0f8a3562461e24f8a576593ff54808158b9a6c98cbcfae14e89a14af7b1e2872970f5f791143899ff927f4a60159d86<br>第二遍e7d6c7d9ab4d3bff65cb79df0cae3b9daadbf879c5d8efb630a389ea4231e1a1599181317b1b86665f053d1d10aa8868fc374b1f00e3b738693a2a77bf8b8a1a | 已發佈 |
 
 > 丙午冬月初十，實值廣州海珠，三五一室。
 > 本表置頂，初九表在下，不混。
