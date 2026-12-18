@@ -1,0 +1,7 @@
+g20ai.txt 損耗記錄
+要求：12000漢字左右
+實得：3912字元，11400位元組，12行
+差額：8088字元
+內容SHA-512：b58d20ad6d9d0d2e5273873cd9bad7d4b321ca17813ee2210be6cdd72d8a1afe968c2cabb6e40a6d7ac5a29d730a0cef6cce71905f65bf184f52c9c2ad984e00
+Gist：https://gist.github.com/taiiyang/d85917e61b8a88476b9d5d0db6a2f4f4#file-g20ai-txt
+處置：先記損耗，不補寫
