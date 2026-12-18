@@ -16,6 +16,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-19 | G20宣言關於機械智慧管制的實值鏈式深入延伸驗收閉合 | [g20ai/](g20ai/) | [release](https://github.com/taiiyang/audit-archive/releases/tag/v2026-12-19-g20ai-3912) | 第一遍16072f635e253080674826ca8b2494a31112991d4085d0e51c9643ba4522dbc513df4a16163beb9bd48b31a373b38dc2f34b15a081d45648d0cb19c2a98d7eb4<br>第二遍e60cb2dcdc0bbb4601dd109bc842ec0e9b4dcfabc94ff6089a0166fa0276594bad55251d1ddebca97c0dba78c0b0cba5007f680901ada60cce8817c920181160 | 已發佈 |
 | 2026-12-18 | 上海八部門人工智能消費行動方案算力券與Token券實值評估 | [sh-ai-token-audit/](sh-ai-token-audit/) | [release](https://github.com/taiiyang/audit-archive/releases/tag/sh-ai-token-audit-20261218) | 第一遍4b6c87f9c2c8195a5c4658a13f28ffaec0f8a3562461e24f8a576593ff54808158b9a6c98cbcfae14e89a14af7b1e2872970f5f791143899ff927f4a60159d86<br>第二遍e7d6c7d9ab4d3bff65cb79df0cae3b9daadbf879c5d8efb630a389ea4231e1a1599181317b1b86665f053d1d10aa8868fc374b1f00e3b738693a2a77bf8b8a1a | 已發佈 |
+| 2026-12-18 | 家樂福USDC審計鑑定備忘錄 | [cf-usdc-20261218/](cf-usdc-20261218/) | [release](https://github.com/taiiyang/audit-archive/releases/tag/cf-usdc-20261218) | 第一遍4a5684519ff831369e03f7e43d48a1d8743159430944a9e52e38726369bea6923710db43d691f61ab4f19772e66be1b1c6d5de8791afdf36326984a8f5be9117<br>第二遍fba55971f640f39c0c269635c71657dd3d8e287f3fa119fedfa4b1e2e00c210fba7f0f2ae781edfeb85fa942bbbdd4b2d868dc19282b1b1e74d23abe5fee1e83 | 已發佈 |
 
 > 丙午冬月初十，實值廣州海珠，三五一室。
 > 本表置頂，初九表在下，不混。
