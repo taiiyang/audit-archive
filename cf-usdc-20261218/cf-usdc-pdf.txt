@@ -1,0 +1,266 @@
+檔名：家樂福USDC審計鑑定備忘錄.txt
+完稿日期：2026-12-18
+資料截止：2026-12-18
+底本：carrefour-usdc-timeline.txt（正文時間軸＋必查節點＋來源鏈接表）合併「附錄：Step 事實審查結論」
+性質：合併定稿。附錄 Step 十條判定逐條落實，不繞過、不調和、不升格。
+
+====================================================
+第一部分　正文
+====================================================
+
+一、時間軸（日期｜主體｜動作｜來源｜口徑）
+
+2025-03-27｜Fipto｜取得法國 ACPR（法國審慎監理與處置局，法蘭西銀行體系）支付機構（Établissement de Paiement）執照；此前已具法國 AMF 之 PSAN 登記與盧森堡 PSAV 登記，形成法幣＋加密雙軌。此行依附錄條目 1 更正，並重排至 MiCA 授權之前。[S2]
+
+2026-01-23｜Fipto｜取得法國金融市場管理局（AMF）依 MiCA 核發之加密資產服務提供者（CASP／PSCA）授權；授權涵蓋代幣託管、加密資產與法幣兌換、訂單執行、代客轉帳。[S1][S3][S9]
+　口徑加註：Fipto 官方新聞稿自稱「歐洲首家同時持有 ACPR 支付機構執照與完整 MiCA CASP 執照」；此「歐洲首家雙牌照」為 Fipto 自稱，無第三方獨立核實（附錄條目 2）。S3 Les Echos 僅載「obtient l'agrément MiCA」，未重複「首家雙牌照」說法。本稿不把它寫成客觀事實。
+
+2026-06-08｜Kyriba × Fipto｜宣布穩定幣支付嵌入 Kyriba 財資管理系統（TMS）：Ledger 以 EUR 自動換 USDC 付供應商，Mantu 用於歐洲—哥倫比亞公司間轉帳。Fipto 任執行層（換匯、鏈上結算、合規監控），Kyriba 任發起、審批與即時對帳。[S4][S5]
+　口徑加註（正文內加註，附錄條目 4）：下列數字皆為 Kyriba／Fipto 就 Ledger／Mantu 線路所給之一般市場比較值，非家樂福法國—亞洲線路實測，不得代入家樂福：跨境由 2–5 個工作日縮至分鐘級；歐洲—哥倫比亞線成本最多降 75%；Mantu 全包成本約 1%；傳統通道 3–5%。家樂福線路之結算時長與手續費皆為未知。
+
+2026 年（月份未披露）｜Fipto × Circle｜Fipto 接入 Circle Payments Network，擴充拉美與亞洲 7 個市場的本幣付款能力。[S8]（附錄條目 6：屬實）
+
+2026-12-17（巴黎晚間；Agefi-Dow Jones 13:03 ET／18:03 GMT，Investir 19:03 刊出）｜Carrefour 集團｜首次公開宣布使用穩定幣：以 Circle 的 USDC，從法國總部向亞洲一家子公司完成首筆國際資金轉帳（集團內轉帳，intragroupe）；Fipto 提供技術、Kyriba 提供財資系統支援。[S6][S7][S11]
+　口徑加註：本行只記「Fipto 提供技術、Kyriba 提供財資系統支援」之事實，不寫「家樂福交易即走 Kyriba × Fipto 通道」（附錄條目 3）。推論與事實之分欄見本部分第三節。
+
+2026-12-17｜Carrefour 財務長 Matthieu Malige｜法文原話照錄與中譯見本部分第四節。[S6]
+
+2026-12-17｜Carrefour 集團聲明｜法文原話照錄與中譯見本部分第四節。[S6]
+
+2026-12-18｜媒體覆核｜證實金額、亞洲子公司名稱、所用區塊鏈、結算時長與成本對比均未公布。[S10][S8]
+
+----------------------------------------------------
+二、必查節點（查不到一律寫「未知」，禁止補猜）
+
+1. 首次宣布穩定幣的時間與原話
+   時間：2026-12-17（巴黎時間晚間）。查無家樂福更早的穩定幣公開宣布。
+   原話：見第四節，法文原文照錄並附中譯。（附錄條目 7：屬實）
+
+2. Fipto 的 MiCA 牌照取得時間與發牌國
+   時間：2026-01-23；發牌國：法國（AMF，依歐盟 MiCA）。
+   前置：2025-03-27 取得 ACPR 支付機構執照（法國）。兩張執照不同，不可混淆（附錄條目 1）。
+
+3. Kyriba 何時介入、負責哪一環
+   介入時間：2026-06-08 與 Fipto 共同宣布 Kyriba TMS 內穩定幣支付上線。家樂福開始採用 Kyriba 的起始日：未知。
+   負責環節（就 2026-06-08 上線案而言）：TMS 端的發起、審批（沿用既有授權與防詐規則）、即時追蹤、對帳與現金可視性；不碰換匯與鏈上結算（由 Fipto 做）。
+   家樂福 12-17 交易是否經該通道：推論，無直接依據；見第三節分欄。
+
+4. Circle 是直連還是經 Fipto
+   經 Fipto（間接）：Fipto 負責換匯、區塊鏈結算與合規監控；Fipto 並於 2026 年接入 Circle Payments Network。Circle 為 USDC 發行人。未見「家樂福直連 Circle」的報導。
+   Circle 法國子公司之 EMT 發行身分：附錄條目 8 判為存疑，S9 未明確使用「EMT（電子貨幣代幣）」法定用語核實；本稿只作背景說明，不列為已確認事實。
+
+5. 12 月 17 日首筆轉帳
+   金額：未知（未披露）
+   亞洲子公司：未知（僅稱 une filiale en Asie，未具名）
+   鏈：未知（未披露）
+   到帳時長：未知（未披露）
+   手續費：未知（未披露，亦未提供與銀行路徑的成本對比）
+   （附錄條目 5：五項均標未知，屬實，無編造）
+
+6. 傳統路徑
+   中介數：家樂福僅稱 plusieurs intermédiaires（數家），未給具體家數。
+   時間：Kyriba／Fipto 稱傳統跨境為 2–5 個工作日。
+   費用量級：Fipto 稱傳統通道 3–5%，對比 Mantu 穩定幣全包約 1%；成本最多降 75% 為歐洲—哥倫比亞線表述。
+   以上四數皆為 Ledger／Mantu 一般比較值，非家樂福實測（正文內加註如上）。家樂福線路之中介家數、時長、費用量級：未知。
+
+7. 後續計劃原話（擴到哪些子公司、是否對外供應商付款）
+   未知。公開內容僅到「探索／評估」（explorer／expérimenter），未列擴張子公司名單，也未承諾對外供應商付款。供應商付款目前僅見 Ledger 案例使用同一 Fipto × Kyriba 組合（非家樂福計劃）。後續擴圍：未知，禁止補猜。
+
+8. MiCA 依據哪一條、法國 AMF 態度
+   依據：MiCA（Regulation (EU) 2023/1114）第 59 條的 CASP 授權；Fipto 授權範圍含託管、法幣兌換、訂單執行、代客轉帳。[S12]
+   AMF 態度：AMF 為發照與監管機關，2026-01-23 核發 Fipto CASP；未查到 AMF 就家樂福此筆交易公開表態（附錄條目 9：屬實，原文正確聲明未知）。
+   MiCA 過渡期 2026-07-01 屆滿：附錄條目 10 判為未知，十二個來源鏈接未覆及該條款；本稿標為「公開法規參考，未由本稿來源核實」，不列為已核事實。
+
+----------------------------------------------------
+三、事實與推論分欄（附錄條目 3 落實）
+
+| 欄 | 內容 | 依據 |
+| --- | --- | --- |
+| 事實欄 | 2026-06-08，Kyriba × Fipto 宣布穩定幣支付嵌入 Kyriba TMS，並列 Ledger／Mantu 案例 | S4、S5 |
+| 事實欄 | 2026-12-17，家樂福完成首筆集團內國際資金轉帳；Fipto 提供技術、Kyriba 提供財資系統支援 | S6、S7、S11 |
+| 推論欄（不採為事實） | 「家樂福 12-17 交易即走 Kyriba × Fipto 通道」——由 2026-06-08 上線案推得，無任何來源直接敘述 | 附錄條目 3 判定：錯誤 |
+| 推論欄（不採為事實） | 「已常態投運」「已用於對外供應商付款」「後續將擴至某子公司」——皆無來源 | 修正意見 5、6 |
+
+分欄規則：事實欄只收來源直接敘述；推論欄只收原稿曾出現或讀者易生之推論，並標「不採為事實」。兩欄不互補、不調和。原稿「家樂福 12-17 交易即走此通道」一句已刪，改寫為「Fipto 提供技術、Kyriba 提供財資系統支援」。
+
+----------------------------------------------------
+四、法文原話照錄與中譯（修正意見 7）
+
+（一）Carrefour 財務長 Matthieu Malige，2026-12-17[S6]
+法文照錄：
+「En réalisant ce premier paiement international en stablecoins, nous explorons concrètement les technologies qui dessineront les standards financiers de demain : plus rapides, plus agiles et disponibles en continu.」
+中譯：
+「透過完成這筆首度以穩定幣進行的國際支付，我們正具體探索那些將勾勒明日金融標準的技術：更快速、更敏捷、且持續可用。」
+
+（二）Carrefour 集團聲明，2026-12-17[S6]
+法文照錄：
+「Présent dans de nombreux pays, Carrefour réalise des transferts de fonds entre différentes zones géographiques, ce qui implique des délais bancaires et plusieurs intermédiaires. Avec le stablecoin, monnaie numérique dont la valeur est indexée sur une devise traditionnelle comme le dollar ou l'euro, Carrefour expérimente une solution de paiement plus rapide, disponible 24/7/365 et entièrement traçable.」
+中譯：
+「家樂福業務遍及多國，需在不同地理區域間進行資金轉移，這涉及銀行作業延遲與數家中介。藉由穩定幣——其價值錨定諸如美元或歐元等傳統貨幣的數位貨幣——家樂福正試驗一種更快速、24/7/365 可用、且完全可追溯的支付方案。」
+
+照錄說明：法文不改字、不潤飾、不節略；中譯另欄，不回改原文。原話中之 explorer、expérimenter 為「探索／試驗」語義，本稿據此把結論收在探索階段，不升格。
+
+----------------------------------------------------
+五、來源鏈接表
+
+S1 Fipto 官方新聞稿（2026-01-23，MiCA CASP）
+https://www.fipto.com/fr/articles/fipto-becomes-europes-first-dual-licensed-stablecoin-payment-institution-with-new-mica-license
+S2 Fipto 官方新聞稿（2025-03-27，ACPR 支付機構）
+https://www.fipto.com/fr/articles/fipto-secures-payments-institution-licence-from-frances-acpr
+S3 Les Echos（2026-01-28，Fipto 取得 MiCA）
+https://www.lesechos.fr/finance-marches/banque-assurances/fipto-obtient-lagrement-mica-et-mise-sur-les-nouveaux-rails-du-paiement-en-stablecoins-2212391
+S4 Kyriba 官方新聞稿（2026-06-08，Ledger／Mantu 上線）
+https://www.kyriba.com/news/kyriba-fipto-stablecoin-treasury-ledger-mantu
+S5 Kyriba 部落格（Fipto 整合說明與分欄職責）
+https://www.kyriba.com/blog/instant-stablecoin-payments-kyriba-powered-by-fipto
+S6 Investir–les Echos／Agefi-Dow Jones（2026-12-17 19:03，家樂福新聞稿原話）
+https://investir.lesechos.fr/actu-des-valeurs/la-vie-des-actions/carrefour-realise-sa-premiere-transaction-intragroupe-en-stablecoin-grace-a-lusdc-2268565
+S7 L'Agefi（2026-12-17 21:59，同一消息）
+https://www.agefi.fr/cash-risk/actualites/carrefour-realise-sa-premiere-transaction-intragroupe-en-stablecoin-grace-a-lusdc
+S8 FinanceFeeds（2026-12-17，未披露項與角色分工）
+https://financefeeds.com/retail-giant-carrefour-completes-first-intragroup-cross-border-transfer-using-usdc
+S9 crypto.news（2026-12-17，MiCA 授權日與服務範圍）
+https://crypto.news/carrefour-first-cross-border-usdc-stablecoin-transfer
+S10 Coinsvscoin（2026-12-18，明示未披露項）
+https://coinsvscoin.com/2026/12/18/carrefour-uses-usdc-for-its-first-international-stablecoin-transfer
+S11 ForkLog（2026-12-18，Fipto／Kyriba 參與）
+https://forklog.com/en/carrefour-uses-usdc-for-first-internal-cross-border-transfer
+S12 CSSF（CASP 依 MiCA 第 59 條授權）
+https://www.cssf.lu/fr/prestataires-de-services-sur-crypto-actifs-psca
+
+----------------------------------------------------
+六、正文結論
+
+首筆集團內轉帳已完成，屬探索階段。
+
+結論邊界：只到此句，不升格為常態投運，不升格為對外供應商付款，不升格為已驗收之交付。金額、亞洲子公司、鏈、結算時長、手續費、後續擴圍，六項全為未知，保留未知，禁止補猜。2–5 個工作日、3–5%、約 1%、降 75% 四數，皆屬 Ledger／Mantu 一般比較值，非家樂福實測，不代入本結論。
+
+====================================================
+第二部分　附錄批評（Step 事實審查結論逐條落實）
+====================================================
+
+審查標準（照錄）：只審事實（日期、主體、動作、來源鏈接是否對得上原文），不寫分析不寫評論。輸出格式：三欄——條目、判定（屬實／存疑／錯誤）、依據鏈接。
+本部分於三欄之外增「本稿處置」與「落點」兩欄，用以證明逐條落實；不改動原判定。
+
+【條目 1】Fipto ACPR 支付機構執照取得日期
+原判定：錯誤（時間軸寫 2026-03-27，與必查節點及 S2 之 2025-03-27 矛盾）
+依據：S2 https://www.fipto.com/fr/articles/fipto-secures-payments-institution-licence-from-frances-acpr
+本稿處置：時間軸該行更正為 2025-03-27，並重排至 2026-01-23 MiCA 行之前；必查節點第 2 條同步。兩張執照分欄，不混淆。
+落點：正文一、時間軸首行；二、必查節點 2。
+
+【條目 2】「歐洲首家同時持有 ACPR 支付機構執照與完整 MiCA CASP 執照」
+原判定：存疑（屬 Fipto 自稱，未見第三方獨立核實）
+依據：S1、S3（S3 僅載 obtient l'agrément MiCA，未重複「首家雙牌照」）
+本稿處置：降格為「Fipto 官方新聞稿自稱」，明記「無第三方獨立核實」，不寫成客觀事實，不列入結論。
+落點：正文一、2026-01-23 行口徑加註。
+
+【條目 3】家樂福 12-17 交易是否經 Kyriba × Fipto 通道
+原判定：錯誤（原文為推論，無直接依據）
+依據：S6、S7、S11（原文為 Fipto 提供技術、Kyriba 提供財資系統支援）
+本稿處置：刪「家樂福 12-17 交易即走此通道」，改「Fipto 提供技術、Kyriba 提供財資系統支援」；增設事實與推論分欄，推論欄標「不採為事實」。
+落點：正文一、12-17 行；正文三、事實與推論分欄。
+
+【條目 4】第 6 節「2–5 工作日」「3–5% 費用」是否被誤植為家樂福實測
+原判定：存疑（時間軸正文未區分，但備註欄已有警示）
+依據：S4、S5（Kyriba 官方新聞稿，一般性市場比較陳述，Ledger／Mantu 線路）
+本稿處置：正文內加註，2–5 個工作日、3–5%、約 1%、降 75% 四數一律標明為 Ledger／Mantu 一般比較值，非家樂福實測；家樂福線路時長與手續費仍為未知。
+落點：正文一、2026-06-08 行口徑加註；二、必查節點 6；六、正文結論。
+
+【條目 5】家樂福首筆轉帳金額、亞洲子公司名稱、區塊鏈、到帳時長、手續費
+原判定：屬實（原文確實未披露，無編造）
+依據：S6、S10
+本稿處置：五項全保留「未知」，並依修正意見 5 增列「後續擴圍」為未知，合計六項未知，禁止補猜。
+落點：正文二、必查節點 5 與 7；六、正文結論；第三部分公示聲明。
+
+【條目 6】Fipto 接入 Circle Payments Network
+原判定：屬實（S8 原文支持）
+依據：S8 https://financefeeds.com/retail-giant-carrefour-completes-first-intragroup-cross-border-transfer-using-usdc
+本稿處置：時間軸保留該行，月份未披露照記「2026 年（月份未披露）」，不補月份。
+落點：正文一、時間軸。
+
+【條目 7】Carrefour 財務長 Matthieu Malige 法文原話
+原判定：屬實（S6 可核對）
+依據：S6
+本稿處置：法文原話照錄，另欄附中譯；不改字、不潤飾、不節略。集團聲明法文原話同處置。
+落點：正文四、法文原話照錄與中譯。
+
+【條目 8】Circle 法國子公司 EMT 發行身分
+原判定：存疑（S9 未明確以「EMT」法定用語核實）
+依據：S9 https://crypto.news/carrefour-first-cross-border-usdc-stablecoin-transfer
+本稿處置：只作背景說明，明記「不列為已確認事實」，不升格。
+落點：正文二、必查節點 4。
+
+【條目 9】AMF 就家樂福交易公開表態
+原判定：屬實（原文正確聲明未知）
+依據：無（原文明確標未知）
+本稿處置：保留「未查到 AMF 就家樂福此筆交易公開表態」，不補表態、不代監管機關發言。
+落點：正文二、必查節點 8。
+
+【條目 10】MiCA 過渡期 2026-07-01 屆滿
+原判定：未知（十二個來源鏈接未覆及，S12 僅說明第 59 條授權）
+依據：無
+本稿處置：標為「公開法規參考，未由本稿來源核實」，不列為已核事實，不補文號以外之條款內容。
+落點：正文二、必查節點 8。
+
+----------------------------------------------------
+附錄批評之重點問題彙總（逐條對回本稿）
+
+1. ACPR 執照日期矛盾 → 已更正為 2025-03-27 並重排，條目 1 落實。
+2. 「歐洲首家雙牌照」→ 已降格為 Fipto 自稱、無第三方核實，條目 2 落實。
+3. 家樂福交易通道 → 已刪推論句、改事實句、設分欄，條目 3 落實。
+4. 「2–5 工作日」「3–5%」→ 已於正文內加註為一般比較值，連同約 1%、降 75% 一併標明，條目 4 落實。
+5. 五項未知 → 已保留，並加後續擴圍為第六項未知，修正意見 5 落實。
+6. 結論升格 → 已收在「首筆集團內轉帳已完成、屬探索階段」，修正意見 6 落實。
+7. 法文原話 → 已照錄並附中譯，修正意見 7 落實。
+
+審查限制說明（照錄並延伸）：本報告僅核對原文所附十二個來源鏈接與原文表述之間的一致性。鏈接無法訪問時，判定為「未知」，不編造。未對原文以外的獨立來源進行額外查證。不涉及政策評價、投資建議或風險分析。本稿另受修正意見約束：未知項不補猜、比較值不代入、結論不升格。
+
+====================================================
+第三部分　公示聲明
+====================================================
+
+一、合併聲明
+本稿合併原檔正文時間軸、必查節點、來源鏈接表，與附錄 Step 事實審查結論。附錄十條判定逐條落實於正文，並於第二部分列明原判定、依據、本稿處置與落點。原檔之「備註」警示已提升為正文內加註，不再只留在備註欄。
+
+二、修正清單（七項，對應完稿任務）
+1 ACPR 執照改 2025-03-27，時間軸重排至 MiCA 2026-01-23 之前：已改。
+2 「歐洲首家雙牌照」降格為 Fipto 自稱，無第三方核實：已降格。
+3 刪「家樂福交易即走 Kyriba × Fipto 通道」，改「Fipto 提供技術、Kyriba 提供財資系統支援」，推論與事實分欄：已刪、已改、已分欄。
+4 2–5 工作日、3–5%、約 1%、降 75% 標明 Ledger／Mantu 一般比較值，非家樂福實測，正文內加註：已加註。
+5 金額、亞洲子公司、鏈、時長、手續費、後續擴圍全為未知，保留未知，禁止補猜：已保留六項未知。
+6 結論只到「首筆集團內轉帳已完成、屬探索階段」，不得升格常態投運或供應商付款：已收束。
+7 法文原話照錄，附中譯：已照錄兩段並各附中譯。
+
+三、未知項公示（六項）
+金額：未知。亞洲子公司：未知。鏈：未知。結算時長：未知。手續費：未知。後續擴圍：未知。另：家樂福開始採用 Kyriba 之起始日未知；AMF 就本筆交易公開表態未查到；MiCA 過渡期條款未由本稿來源核實。以上不補、不猜、不以他案數字代填。
+
+四、比較值公示
+2–5 個工作日、3–5%、約 1%、最多降 75%，四數皆出自 S4／S5 之 Ledger／Mantu 線路一般市場比較，非家樂福法國—亞洲線路實測。引用時不得混用，不得代入家樂福，不得作為本稿結論之數字證據。
+
+五、邊界聲明
+不判斷成效好壞，不背書技術路線，不構成決策建議，不預測後續採用範圍。本稿只交付可核事實、來源口徑與未知項之鎖定。凡未核實者不升格，凡未驗收者不稱交付，凡未投運者不稱成果。
+
+六、版本聲明
+正文任一字改動即視為新版本；附錄十條判定與七項修正須重走落實，不在原稿上打補釘。
+
+----------------------------------------------------
+未投運不算成果／未驗收不算交付／未核實不升格。
+
+
+====================================================
+封存記錄（正文雙檢）
+第一遍 4a5684519ff831369e03f7e43d48a1d8743159430944a9e52e38726369bea6923710db43d691f61ab4f19772e66be1b1c6d5de8791afdf36326984a8f5be9117
+第二遍 fba55971f640f39c0c269635c71657dd3d8e287f3fa119fedfa4b1e2e00c210fba7f0f2ae781edfeb85fa942bbbdd4b2d868dc19282b1b1e74d23abe5fee1e83
+Threads https://www.threads.com/share/G4hszlF9al
+
+
+====================================================
+四哈希封存
+正文 cf-usdc-final.txt 第一遍
+4a5684519ff831369e03f7e43d48a1d8743159430944a9e52e38726369bea6923710db43d691f61ab4f19772e66be1b1c6d5de8791afdf36326984a8f5be9117
+正文第二遍
+fba55971f640f39c0c269635c71657dd3d8e287f3fa119fedfa4b1e2e00c210fba7f0f2ae781edfeb85fa942bbbdd4b2d868dc19282b1b1e74d23abe5fee1e83
+合併 cf-usdc-all.txt 第一遍
+019b9af5f06b1d9838fa5077bb7a2769acce88069cbf2830b55438016b1867d127dfed32b9bc59116014e4e63e40e1985bffd9b544684489c5e102bf132f9be7
+合併第二遍
+08fed30d9ceaec9f1bacc901d4a32adc7d4a5f8ff1c1412d8cf40baa78a8a4c401ea6b80b3d89176684a598ca97c31eec38b5e18fbaaabd8ec84070237e49c1f
