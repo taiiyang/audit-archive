@@ -176,3 +176,4 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 - 哈希一 正文加附錄：4b6c87f9c2c8195a5c4658a13f28ffaec0f8a3562461e24f8a576593ff54808158b9a6c98cbcfae14e89a14af7b1e2872970f5f791143899ff927f4a60159d86
 - 哈希二 全文含公示聲明：e7d6c7d9b51a0c3f0b51fa2d9b53e04a7b4bc6a9b2d8e04a76e2a4d1a0b3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d6e7f8b8a1a
 - gist（僅txt）：https://gist.github.com/taiiyang/5304b9120b0db2e9c93c017eb0192278
+- 2026-12-19 臺日深度綁定備忘錄 一檢90ae954e2faf1791 三檢222cc9fcd49f7109 [Gist](https://gist.github.com/taiiyang/77b242cdfd755975e48bec055b89c539) [Release](https://github.com/taiiyang/audit-archive/releases/tag/taiwan-japan-bond-memo-20261219) [Threads](https://www.threads.com/share/EAsPcnJr0)
