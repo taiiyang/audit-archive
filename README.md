@@ -14,7 +14,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 
 | 日期 | 主題 | 文件夾 | 載荷 | SHA-512 第 1 遍 | 狀態 |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-19 | G20宣言關於機械智慧管制的實值鏈式深入延伸驗收閉合 | [g20ai/](g20ai/) | [release](https://github.com/taiiyang/audit-archive/releases/tag/v2026-12-19-g20ai-3912) | 318384595ad058dda5be984c27b54af22cb5f82829b7a2322d34302dd135f9051278fb113b4838a89ea7800ea31591f3add9da2844ab4ce71e6bfc58a856eff6 | 已發佈 |
+| 2026-12-19 | G20宣言關於機械智慧管制的實值鏈式深入延伸驗收閉合 | [g20ai/](g20ai/) | [release](https://github.com/taiiyang/audit-archive/releases/tag/v2026-12-19-g20ai-3912) | 第一遍16072f635e253080674826ca8b2494a31112991d4085d0e51c9643ba4522dbc513df4a16163beb9bd48b31a373b38dc2f34b15a081d45648d0cb19c2a98d7eb4<br>第二遍e60cb2dcdc0bbb4601dd109bc842ec0e9b4dcfabc94ff6089a0166fa0276594bad55251d1ddebca97c0dba78c0b0cba5007f680901ada60cce8817c920181160 | 已發佈 |
 
 > 丙午冬月初十，實值廣州海珠，三五一室。
 > 本表置頂，初九表在下，不混。
