@@ -14,7 +14,7 @@ TXT 為驗鏈母本，PDF 僅為呈現層，不參與鏈計算。TXT 與 PDF 不
 
 | 日期 | 主題 | 文件夾 | 載荷 | SHA-512 第 1 遍 | 狀態 |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-19 | 三人公開文本擷取彙編 | sanren-20261219/ | txt+pdf+manifest | 3613ebbc81a53682 | 四檢齊全 |
+| 2026-12-19 | 三人公開文本擷取彙編 | [sanren-20261219/](sanren-20261219/) | [release](https://github.com/taiiyang/audit-archive/releases/tag/sanren-20261219) | 3613ebbc81a53682 | 四檢齊全 |
 
 > 丙午冬月十一，實值廣州海珠，三五一室。冬月十二表在上，初十表在下，不混。
 
