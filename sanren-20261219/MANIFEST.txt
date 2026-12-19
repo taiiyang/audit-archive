@@ -20,3 +20,5 @@ full.txt SHA-512:
 2ff4ef5e9839328e218c6bca18ef62c1e629f4e861969f5ac7a68a5e88b5c1f54944975870d1adbf98e4dbe588dde2d3c8be41f850adcc27fa9d1f500524bd24
 full.pdf SHA-512:
 f50b82e6ed523bc145f7024f2c7302f391cb9dae0c64526bc55b0f0489cac20bc74eee0ffde18f9b115f238a0573b8d1653e82072967f20ccc44a24162599e22
+Gist: https://gist.github.com/taiiyang/9470620e7b2f7e73222fd9f0be1f5a3d
+Threads: https://www.threads.com/share/Bprm7xcUyY
